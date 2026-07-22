@@ -1,0 +1,12 @@
+services:
+  clinical-cdisc-ai-agent:
+    build: .
+    container_name: clinical-cdisc-ai-agent
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    volumes:
+      - ./data/knowledge:/app/data/knowledge
+      - ./data/uploads:/app/data/uploads
+    restart: unless-stopped
