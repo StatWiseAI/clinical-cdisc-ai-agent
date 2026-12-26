@@ -36,13 +36,21 @@ def adsl_panel(df: pd.DataFrame) -> dict:
     by_arm = df.groupby("ARM")["USUBJID"].nunique().reset_index(name="Subjects")
     sex = df.groupby(["ARM", "SEX"])["USUBJID"].nunique().unstack(fill_value=0)
     age = df.groupby("ARM")["AGE"].agg(["mean", "std", "min", "max"]).round(1)
-    disc = df.groupby(["ARM", "EOSSTT"])["USUBJID"].nunique().unstack(fill_value=0)
-    compl = (disc.get("COMPLETED", pd.Series(0, index=disc.index)) /
-             disc.sum(axis=1) * 100).round(1)
+    if "EOSSTT" in df.columns:
+        disc = df.groupby(["ARM", "EOSSTT"])["USUBJID"].nunique().unstack(fill_value=0)
+        done_col = next((c for c in disc.columns if str(c).upper().startswith("COMPLETED")), None)
+        totals = disc.sum(axis=1)
+        compl = (disc[done_col] / totals * 100).round(1) if done_col and totals.sum() else pd.Series(np.nan, index=totals.index)
+    else:
+        disc = pd.DataFrame(index=df["ARM"].unique())
+        compl = pd.Series(np.nan, index=df["ARM"].unique())
     anova_p = None
-    groups = [g["AGE"].dropna() for _, g in df.groupby("ARM")]
+    groups = [g["AGE"].dropna() for _, g in df.groupby("ARM")] if "AGE" in df.columns else []
     if len(groups) > 1 and all(len(g) > 2 for g in groups):
-        anova_p = float(stats.f_oneway(*groups).pvalue)
+        try:
+            anova_p = float(stats.f_oneway(*groups).pvalue)
+        except Exception:
+            anova_p = None
     return {"by_arm": by_arm, "sex": sex, "age": age, "disposition": disc,
             "completion_pct": compl, "age_anova_p": anova_p, "bmi": df.get("BMI")}
 

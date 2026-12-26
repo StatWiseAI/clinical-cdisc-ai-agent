@@ -85,6 +85,14 @@ with st.sidebar:
                       help="The example study is a fully simulated Phase II hypertension trial "
                            "with four ADaM datasets. Your uploads stay in this session.")
     st.divider()
+    st.subheader("Study context (optional)")
+    phase = st.selectbox("Trial phase", ["auto / not specified", "Preclinical", "Phase I", "Phase II",
+                                         "Phase III", "Phase IV", "Medical device study", "Observational"])
+    indica = st.text_input("Indication / disease", placeholder="e.g. hypertension, oncology, rare disease…",
+                           help="Descriptive only: shapes AI wording. The statistics adapt to your DATA, never to this setting.")
+    st.session_state["study_phase"] = phase
+    st.session_state["study_indication"] = indica.strip()
+    st.divider()
     st.subheader("Knowledge base")
     st.caption(f"{len(list_knowledge_files(config.knowledge_dir))} document(s) indexed for grounded answers")
     if st.button("Build / Refresh knowledge index", use_container_width=True):
@@ -116,8 +124,13 @@ else:
 
 # ---------------- header ----------------
 st.title("🧬 Clinical / Biometrics / CDISC Agent")
-st.caption("Explore ADaM-style datasets with automated statistical analyses, then interrogate "
-           "them — and your own SOPs — with a grounded AI agent.")
+_ind = st.session_state.get("study_indication") or ""
+_ph = st.session_state.get("study_phase") or ""
+_has_ctx = bool(_ind) or (_ph and _ph != "auto / not specified")
+st.caption(("Study context: " + _ind + (" — " + _ph if _ph and _ph != "auto / not specified" else "") + " — " if _has_ctx else "")
+           + "Explore ADaM-style datasets with automated statistical analyses, then interrogate "
+             "them — and your own SOPs — with a grounded AI agent. Works for any indication, phase "
+             "or device study: the analyses adapt to your data, not to a fixed indication.")
 
 tab_over, tab_data, tab_stats, tab_ai, tab_know, tab_struct = st.tabs(
     ["🏥 Overview", "📁 Datasets", "📊 Statistical Analysis",
@@ -197,11 +210,18 @@ with tab_stats:
                     fig = px.bar(panel["by_arm"], x="ARM", y="Subjects", color_discrete_sequence=[NAVY])
                     st.plotly_chart(style_fig(fig, 320, legend=False), use_container_width=True)
                 with c2:
-                    fig2 = px.bar(panel["completion_pct"].reset_index(), x="ARM", y="EOSSTT",
-                                  labels={"EOSSTT": "% completed"}, color_discrete_sequence=[ORANGE])
-                    st.plotly_chart(style_fig(fig2, 320, legend=False), use_container_width=True)
+                    comp = panel.get("completion_pct")
+                    if comp is None or comp.dropna().empty:
+                        st.info("No disposition status (EOSSTT) in this dataset — completion rate n/a.")
+                    else:
+                        cc = comp.reset_index()
+                        cc.columns = ["ARM", "pct"]
+                        fig2 = px.bar(cc, x="ARM", y="pct", labels={"pct": "% completed"},
+                                      color_discrete_sequence=[ORANGE])
+                        st.plotly_chart(style_fig(fig2, 320, legend=False), use_container_width=True)
                 st.markdown("**Age by arm** — ANOVA across arms: " +
-                            (f"p = {panel['age_anova_p']:.3f} (baseline comparability)" if panel["age_anova_p"] else "n/a"))
+                            (f"p = {panel['age_anova_p']:.3f} (baseline comparability)"
+                             if panel.get("age_anova_p") else "n/a"))
                 st.dataframe(panel["age"], use_container_width=True)
             elif kind == "BDS":
                 panel = bds_panel(df)
@@ -280,6 +300,11 @@ with tab_ai:
         if extra:
             ctx += f"\nCOMPUTED ANALYSIS RESULTS (authoritative, calculated in-app): {extra}"
         ds_ctx.append(ctx)
+    _ph = st.session_state.get("study_phase") or ""
+    _ind = st.session_state.get("study_indication") or ""
+    study_note = ""
+    if _ind or (_ph and _ph != "auto / not specified"):
+        study_note = f"\nSTUDY CONTEXT (user-provided, descriptive): phase={_ph or 'unspecified'}; indication={_ind or 'unspecified'}."
     knowledge_index = st.session_state.knowledge_index
     if knowledge_index is None:
         knowledge_index = load_or_build_index(config)
@@ -295,7 +320,7 @@ with tab_ai:
             chunks = retrieve_context(knowledge_index, prompt, config.top_k) if knowledge_index else []
             with st.spinner("Thinking…"):
                 answer = answer_question(config, prompt, st.session_state.messages[-8:], chunks,
-                                         "\n\n".join(ds_ctx) if ds_ctx else "No datasets loaded.")
+                                         "\n\n".join(ds_ctx) if ds_ctx else "No datasets loaded.") + study_note
             st.markdown(answer)
             if chunks:
                 with st.expander("Sources"):
@@ -314,7 +339,29 @@ with tab_know:
         for f in files:
             st.caption(f"• {f}")
         st.caption("Add PDFs/MD/TXT/DOCX (SOPs, SAPs, reviewer guides) to data/knowledge/, then rebuild the index in the sidebar.")
+    with c1:
+        st.markdown("**Admin: upload SOPs / SAPs / standards**")
+        ups = st.file_uploader("Add documents (PDF, DOCX, TXT, MD)", type=["pdf", "docx", "txt", "md"],
+                               accept_multiple_files=True, key="kb_upload")
+        if ups and st.button("Save to knowledge base & rebuild index", type="primary", use_container_width=True):
+            n_ok = 0
+            for f in ups:
+                dest = Path(config.knowledge_dir) / f.name
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_bytes(f.getbuffer())
+                n_ok += 1
+            with st.spinner("Rebuilding index…"):
+                st.session_state.knowledge_index = load_or_build_index(config, force_rebuild=True)
+            st.success(f"{n_ok} document(s) added and indexed — they now ground every answer.")
+        st.caption("Naming convention: an ID prefix makes citations clean, e.g. "
+                   "`SOP-BIOM-001_v2.0_SAP-preparation.pdf` — file names are cited as sources in AI answers.")
     with c2:
+        st.markdown("""<div class="sw-note"><b>Starter pack (replace me):</b> this deployment ships with four
+        <b>placeholder SOPs</b> (SAP preparation, ADaM standards, independent QC, data handling &amp; privacy)
+        plus reference standards (ICH E9, device statistical considerations, a FDA statistical review,
+        Define-XML). They are real documents to demonstrate grounding — <b>replace the placeholders with
+        your own controlled SOPs</b> using the upload panel on the left.</div>""",
+        unsafe_allow_html=True)
         st.markdown("""<div class="sw-note"><b>How grounding works:</b> your documents are chunked and
         TF-IDF-indexed locally. For each question the agent retrieves the top passages and must cite them;
         if the knowledge base lacks the answer it says so instead of inventing. No document ever leaves this
