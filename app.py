@@ -128,3 +128,14 @@ st.divider()
 st.caption(
     "Important: this tool is an accelerator for professional biometrics work. It does not replace validated statistical programming, medical review, or formal QC."
 )
+
+# StatWise AI brand footer (added during productization)
+try:
+    st.markdown("""
+    <div style="margin-top:24px;padding:12px 16px;border-top:1px solid #E3E9EF;color:#6B7A88;font-size:.82rem;text-align:center;">
+    © 2026 <b>StatWise AI</b> — Data &amp; Analytics Consulting · statwiseai.com ·
+    AI answers are model-generated interpretations; verify against your SOPs and data.
+    </div>
+    """, unsafe_allow_html=True)
+except Exception:
+    pass
