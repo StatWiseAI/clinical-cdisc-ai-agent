@@ -124,10 +124,15 @@ def logrank(durations, events, groups) -> float:
 
 
 def tte_panel(df: pd.DataFrame) -> dict:
-    med = df.groupby("ARM")["AVAL"].apply(
-        lambda s: float(np.interp(0.5, [1] + list(_km_surv(s.to_numpy()))[1],
-                                  [0] + list(_km_surv(s.to_numpy()))[0]))
-        if (_km_surv(s.to_numpy())[1].min() <= 0.5) else np.nan)
+    def _km_median(g):
+        vals = g.to_numpy()
+        ts, ss = km_curve(vals, (np.ones_like(vals)).astype(int)) if vals.ndim == 1 else _km_surv(vals)
+        if len(ss) == 0 or ss[-1] > 0.5:
+            return np.nan  # curve never reaches 50% -> median not reached
+        # ss is decreasing; reverse both so x is increasing for np.interp
+        return float(np.interp(0.5, list(ss)[::-1], list(ts)[::-1]))
+
+    med = df.groupby("ARM")["AVAL"].apply(_km_median)
     p = logrank(df["AVAL"].to_numpy(), (df["CNSR"] == 0).astype(int).to_numpy(), df["ARM"])
     curves = {}
     for arm, g in df.groupby("ARM"):

@@ -1,0 +1,392 @@
+STUDYID,USUBJID,AETERM,AEDECOD,AESOC,AESEV,AEREL,AESER,AESTDY,AEENDY,ARM
+ONC-2025-02,ONC-2025-02-0031,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,51,97,SoC (control)
+ONC-2025-02,ONC-2025-02-0196,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,17,39,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0169,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,4,87,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0057,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,68,53,SoC (control)
+ONC-2025-02,ONC-2025-02-0171,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,RELATED,N,158,113,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0091,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",SEVERE,RELATED,N,120,163,SoC (control)
+ONC-2025-02,ONC-2025-02-0164,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,RELATED,N,58,44,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0103,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,134,90,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0137,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,NOT RELATED,N,68,41,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0194,Pneumonia,Pneumonia,Infections and infestations,MODERATE,RELATED,N,60,3,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0115,Asthenia,Asthenia,General disorders,MILD,RELATED,N,40,152,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0067,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,22,19,SoC (control)
+ONC-2025-02,ONC-2025-02-0190,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,RELATED,N,15,131,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0139,Fatigue,Fatigue,General disorders,MILD,NOT RELATED,N,22,164,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0200,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,65,85,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0102,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,132,63,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0173,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,33,110,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0088,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,78,56,SoC (control)
+ONC-2025-02,ONC-2025-02-0132,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,107,53,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0150,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,124,23,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0007,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,73,92,SoC (control)
+ONC-2025-02,ONC-2025-02-0014,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,NOT RELATED,N,5,149,SoC (control)
+ONC-2025-02,ONC-2025-02-0070,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,131,69,SoC (control)
+ONC-2025-02,ONC-2025-02-0065,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,106,2,SoC (control)
+ONC-2025-02,ONC-2025-02-0099,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,157,130,SoC (control)
+ONC-2025-02,ONC-2025-02-0191,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,34,23,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0200,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,30,15,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0086,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,RELATED,N,49,109,SoC (control)
+ONC-2025-02,ONC-2025-02-0119,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,32,163,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0108,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",SEVERE,RELATED,N,48,107,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0195,Nausea,Nausea,Gastrointestinal disorders,MODERATE,NOT RELATED,N,116,98,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0057,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,NOT RELATED,N,118,39,SoC (control)
+ONC-2025-02,ONC-2025-02-0114,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,143,40,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0094,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,84,68,SoC (control)
+ONC-2025-02,ONC-2025-02-0086,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MODERATE,NOT RELATED,N,36,153,SoC (control)
+ONC-2025-02,ONC-2025-02-0124,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,N,146,155,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0114,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,RELATED,N,7,56,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0047,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,NOT RELATED,N,26,114,SoC (control)
+ONC-2025-02,ONC-2025-02-0028,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,NOT RELATED,N,82,131,SoC (control)
+ONC-2025-02,ONC-2025-02-0047,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,93,142,SoC (control)
+ONC-2025-02,ONC-2025-02-0053,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,NOT RELATED,N,125,148,SoC (control)
+ONC-2025-02,ONC-2025-02-0182,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,RELATED,N,159,32,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0022,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,RELATED,Y,155,118,SoC (control)
+ONC-2025-02,ONC-2025-02-0029,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,46,138,SoC (control)
+ONC-2025-02,ONC-2025-02-0098,Vomiting,Vomiting,Gastrointestinal disorders,MILD,NOT RELATED,N,95,131,SoC (control)
+ONC-2025-02,ONC-2025-02-0180,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,155,19,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0117,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,117,103,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0170,Oedema Peripheral,Oedema Peripheral,General disorders,SEVERE,RELATED,N,48,158,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0135,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,RELATED,N,137,166,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0151,Asthenia,Asthenia,General disorders,MILD,RELATED,N,80,100,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0196,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,NOT RELATED,N,113,12,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0148,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,138,40,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0103,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,60,122,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0052,Asthenia,Asthenia,General disorders,MODERATE,NOT RELATED,N,87,93,SoC (control)
+ONC-2025-02,ONC-2025-02-0002,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,19,49,SoC (control)
+ONC-2025-02,ONC-2025-02-0182,Pneumonia,Pneumonia,Infections and infestations,SEVERE,NOT RELATED,N,31,92,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0066,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,SEVERE,RELATED,N,88,93,SoC (control)
+ONC-2025-02,ONC-2025-02-0153,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,10,5,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0101,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,28,36,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0066,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,NOT RELATED,N,34,84,SoC (control)
+ONC-2025-02,ONC-2025-02-0036,Nausea,Nausea,Gastrointestinal disorders,MODERATE,NOT RELATED,N,78,58,SoC (control)
+ONC-2025-02,ONC-2025-02-0071,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,126,32,SoC (control)
+ONC-2025-02,ONC-2025-02-0189,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,11,89,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0195,Asthenia,Asthenia,General disorders,MODERATE,NOT RELATED,N,66,85,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0017,Stomatitis,Stomatitis,Gastrointestinal disorders,MODERATE,RELATED,Y,53,55,SoC (control)
+ONC-2025-02,ONC-2025-02-0141,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,RELATED,N,46,157,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0182,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,150,160,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0143,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,98,37,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0055,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,RELATED,N,60,67,SoC (control)
+ONC-2025-02,ONC-2025-02-0116,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,RELATED,N,5,69,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0181,Asthenia,Asthenia,General disorders,SEVERE,NOT RELATED,N,96,156,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0052,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,10,89,SoC (control)
+ONC-2025-02,ONC-2025-02-0164,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,68,14,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0049,Dysgeusia,Dysgeusia,Nervous system disorders,MODERATE,NOT RELATED,N,143,127,SoC (control)
+ONC-2025-02,ONC-2025-02-0067,Pneumonia,Pneumonia,Infections and infestations,MODERATE,NOT RELATED,N,112,75,SoC (control)
+ONC-2025-02,ONC-2025-02-0142,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MODERATE,RELATED,N,93,5,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0184,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,NOT RELATED,N,109,146,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0141,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,66,70,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0120,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,NOT RELATED,N,22,42,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0115,Fatigue,Fatigue,General disorders,MODERATE,NOT RELATED,N,130,84,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0144,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,N,52,119,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0176,Asthenia,Asthenia,General disorders,MODERATE,NOT RELATED,N,91,63,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0088,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,121,86,SoC (control)
+ONC-2025-02,ONC-2025-02-0106,Vomiting,Vomiting,Gastrointestinal disorders,MILD,RELATED,N,3,141,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0013,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,98,67,SoC (control)
+ONC-2025-02,ONC-2025-02-0024,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,1,88,SoC (control)
+ONC-2025-02,ONC-2025-02-0181,Fatigue,Fatigue,General disorders,MILD,NOT RELATED,N,90,127,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0021,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,12,84,SoC (control)
+ONC-2025-02,ONC-2025-02-0098,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,NOT RELATED,N,107,102,SoC (control)
+ONC-2025-02,ONC-2025-02-0073,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,RELATED,N,80,145,SoC (control)
+ONC-2025-02,ONC-2025-02-0103,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MODERATE,RELATED,N,63,49,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0179,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,142,74,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0165,Asthenia,Asthenia,General disorders,MILD,RELATED,N,50,62,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0108,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,141,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0187,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,140,4,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0042,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,78,15,SoC (control)
+ONC-2025-02,ONC-2025-02-0158,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,NOT RELATED,Y,66,36,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0087,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,115,69,SoC (control)
+ONC-2025-02,ONC-2025-02-0051,Dysgeusia,Dysgeusia,Nervous system disorders,MODERATE,NOT RELATED,N,126,96,SoC (control)
+ONC-2025-02,ONC-2025-02-0190,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,144,4,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0099,Fatigue,Fatigue,General disorders,MILD,RELATED,N,55,10,SoC (control)
+ONC-2025-02,ONC-2025-02-0144,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,Y,73,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0144,Diarrhoea,Diarrhoea,Gastrointestinal disorders,SEVERE,RELATED,N,40,146,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0035,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,RELATED,N,139,152,SoC (control)
+ONC-2025-02,ONC-2025-02-0121,Headache,Headache,Nervous system disorders,MILD,RELATED,N,79,25,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0106,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,79,18,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0134,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,158,79,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0113,Fatigue,Fatigue,General disorders,MILD,RELATED,N,41,37,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0017,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,NOT RELATED,N,26,156,SoC (control)
+ONC-2025-02,ONC-2025-02-0154,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,105,156,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0014,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,90,65,SoC (control)
+ONC-2025-02,ONC-2025-02-0032,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,152,88,SoC (control)
+ONC-2025-02,ONC-2025-02-0029,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,NOT RELATED,N,109,69,SoC (control)
+ONC-2025-02,ONC-2025-02-0188,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,RELATED,N,23,86,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0127,Vomiting,Vomiting,Gastrointestinal disorders,MILD,NOT RELATED,N,1,19,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0001,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,RELATED,N,131,116,SoC (control)
+ONC-2025-02,ONC-2025-02-0057,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,99,104,SoC (control)
+ONC-2025-02,ONC-2025-02-0199,Dysgeusia,Dysgeusia,Nervous system disorders,MODERATE,RELATED,N,8,152,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0054,Pneumonia,Pneumonia,Infections and infestations,MILD,NOT RELATED,N,120,41,SoC (control)
+ONC-2025-02,ONC-2025-02-0168,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,Y,34,34,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0021,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,NOT RELATED,N,11,112,SoC (control)
+ONC-2025-02,ONC-2025-02-0020,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,78,72,SoC (control)
+ONC-2025-02,ONC-2025-02-0153,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,34,9,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0040,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,132,90,SoC (control)
+ONC-2025-02,ONC-2025-02-0082,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,15,101,SoC (control)
+ONC-2025-02,ONC-2025-02-0145,Asthenia,Asthenia,General disorders,MILD,RELATED,N,126,145,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0170,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,RELATED,N,83,4,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0138,Stomatitis,Stomatitis,Gastrointestinal disorders,MODERATE,RELATED,N,133,33,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0057,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MODERATE,RELATED,N,147,152,SoC (control)
+ONC-2025-02,ONC-2025-02-0190,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,RELATED,N,53,58,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0165,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,96,119,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0192,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,126,119,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0116,Stomatitis,Stomatitis,Gastrointestinal disorders,SEVERE,RELATED,N,46,92,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0176,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,101,84,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0168,Asthenia,Asthenia,General disorders,MILD,NOT RELATED,N,42,158,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0105,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",SEVERE,RELATED,N,116,79,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0111,Dysgeusia,Dysgeusia,Nervous system disorders,MODERATE,RELATED,N,124,86,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0025,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MILD,RELATED,N,96,160,SoC (control)
+ONC-2025-02,ONC-2025-02-0190,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,122,113,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0030,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,118,69,SoC (control)
+ONC-2025-02,ONC-2025-02-0069,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,RELATED,N,10,114,SoC (control)
+ONC-2025-02,ONC-2025-02-0019,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,70,49,SoC (control)
+ONC-2025-02,ONC-2025-02-0082,Vomiting,Vomiting,Gastrointestinal disorders,MILD,NOT RELATED,N,55,54,SoC (control)
+ONC-2025-02,ONC-2025-02-0040,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",SEVERE,NOT RELATED,N,42,128,SoC (control)
+ONC-2025-02,ONC-2025-02-0156,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,25,106,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0153,Asthenia,Asthenia,General disorders,SEVERE,RELATED,N,131,166,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0193,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,NOT RELATED,N,30,10,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0164,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,RELATED,N,122,55,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0117,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,57,142,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0174,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,93,146,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0094,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",SEVERE,NOT RELATED,N,124,89,SoC (control)
+ONC-2025-02,ONC-2025-02-0183,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,RELATED,N,15,62,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0086,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MODERATE,RELATED,N,5,124,SoC (control)
+ONC-2025-02,ONC-2025-02-0163,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,86,23,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0173,Asthenia,Asthenia,General disorders,MILD,RELATED,N,87,103,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0166,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,71,141,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0077,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,Y,89,50,SoC (control)
+ONC-2025-02,ONC-2025-02-0067,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,RELATED,N,100,116,SoC (control)
+ONC-2025-02,ONC-2025-02-0180,Fatigue,Fatigue,General disorders,MILD,RELATED,N,30,147,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0187,Asthenia,Asthenia,General disorders,MILD,RELATED,N,109,159,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0101,Headache,Headache,Nervous system disorders,MODERATE,RELATED,N,50,3,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0125,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,RELATED,N,84,111,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0097,Asthenia,Asthenia,General disorders,MILD,RELATED,N,47,51,SoC (control)
+ONC-2025-02,ONC-2025-02-0026,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,2,139,SoC (control)
+ONC-2025-02,ONC-2025-02-0139,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,40,107,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0150,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,51,35,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0062,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,10,154,SoC (control)
+ONC-2025-02,ONC-2025-02-0077,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,58,147,SoC (control)
+ONC-2025-02,ONC-2025-02-0186,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,6,61,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0005,Headache,Headache,Nervous system disorders,MODERATE,RELATED,N,112,119,SoC (control)
+ONC-2025-02,ONC-2025-02-0163,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,153,96,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0055,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,152,131,SoC (control)
+ONC-2025-02,ONC-2025-02-0013,Nasopharyngitis,Nasopharyngitis,Infections and infestations,SEVERE,NOT RELATED,N,147,135,SoC (control)
+ONC-2025-02,ONC-2025-02-0050,Nasopharyngitis,Nasopharyngitis,Infections and infestations,SEVERE,NOT RELATED,N,85,49,SoC (control)
+ONC-2025-02,ONC-2025-02-0187,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,N,48,151,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0125,Asthenia,Asthenia,General disorders,MODERATE,RELATED,N,99,43,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0185,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,NOT RELATED,N,62,92,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0074,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,RELATED,N,1,60,SoC (control)
+ONC-2025-02,ONC-2025-02-0031,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MILD,NOT RELATED,Y,54,79,SoC (control)
+ONC-2025-02,ONC-2025-02-0074,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,91,67,SoC (control)
+ONC-2025-02,ONC-2025-02-0069,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,14,16,SoC (control)
+ONC-2025-02,ONC-2025-02-0130,Asthenia,Asthenia,General disorders,MILD,NOT RELATED,N,101,58,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0149,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,NOT RELATED,N,90,162,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0147,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,RELATED,N,85,40,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0175,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,100,40,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0156,Neutropenia,Neutropenia,Blood and lymphatic system disorders,SEVERE,RELATED,N,63,41,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0069,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,N,30,15,SoC (control)
+ONC-2025-02,ONC-2025-02-0104,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,41,162,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0195,Stomatitis,Stomatitis,Gastrointestinal disorders,MODERATE,NOT RELATED,N,70,61,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0164,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,RELATED,N,111,55,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0191,Asthenia,Asthenia,General disorders,MILD,RELATED,N,27,50,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0034,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,RELATED,N,113,3,SoC (control)
+ONC-2025-02,ONC-2025-02-0018,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,RELATED,N,35,74,SoC (control)
+ONC-2025-02,ONC-2025-02-0170,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,62,20,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0093,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,48,95,SoC (control)
+ONC-2025-02,ONC-2025-02-0035,Oedema Peripheral,Oedema Peripheral,General disorders,SEVERE,NOT RELATED,N,23,3,SoC (control)
+ONC-2025-02,ONC-2025-02-0090,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,NOT RELATED,N,97,116,SoC (control)
+ONC-2025-02,ONC-2025-02-0191,Nausea,Nausea,Gastrointestinal disorders,SEVERE,NOT RELATED,N,52,5,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0083,Pneumonia,Pneumonia,Infections and infestations,MODERATE,RELATED,N,21,44,SoC (control)
+ONC-2025-02,ONC-2025-02-0157,Vomiting,Vomiting,Gastrointestinal disorders,MILD,RELATED,N,139,161,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0101,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,RELATED,N,5,154,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0083,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MODERATE,NOT RELATED,N,149,74,SoC (control)
+ONC-2025-02,ONC-2025-02-0045,Pneumonia,Pneumonia,Infections and infestations,MODERATE,NOT RELATED,N,37,28,SoC (control)
+ONC-2025-02,ONC-2025-02-0021,Pneumonia,Pneumonia,Infections and infestations,MILD,NOT RELATED,N,151,125,SoC (control)
+ONC-2025-02,ONC-2025-02-0019,Neutropenia,Neutropenia,Blood and lymphatic system disorders,SEVERE,RELATED,N,79,43,SoC (control)
+ONC-2025-02,ONC-2025-02-0047,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,NOT RELATED,N,146,157,SoC (control)
+ONC-2025-02,ONC-2025-02-0144,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,146,88,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0082,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,55,146,SoC (control)
+ONC-2025-02,ONC-2025-02-0116,Asthenia,Asthenia,General disorders,MODERATE,RELATED,N,79,151,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0124,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,10,132,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0160,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,13,97,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0106,Nausea,Nausea,Gastrointestinal disorders,MODERATE,RELATED,Y,87,150,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0176,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,RELATED,N,140,120,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0074,Vomiting,Vomiting,Gastrointestinal disorders,SEVERE,NOT RELATED,N,95,63,SoC (control)
+ONC-2025-02,ONC-2025-02-0077,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,82,7,SoC (control)
+ONC-2025-02,ONC-2025-02-0174,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,SEVERE,NOT RELATED,N,10,77,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0181,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,54,128,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0074,Oedema Peripheral,Oedema Peripheral,General disorders,SEVERE,NOT RELATED,N,30,31,SoC (control)
+ONC-2025-02,ONC-2025-02-0172,Fatigue,Fatigue,General disorders,SEVERE,RELATED,N,1,154,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0150,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,RELATED,N,57,75,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0076,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,92,36,SoC (control)
+ONC-2025-02,ONC-2025-02-0155,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,RELATED,N,139,16,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0119,Fatigue,Fatigue,General disorders,MILD,RELATED,N,44,33,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0191,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,138,35,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0074,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,139,18,SoC (control)
+ONC-2025-02,ONC-2025-02-0046,Febrile Neutropenia,Febrile Neutropenia,Infections and infestations,MILD,NOT RELATED,N,80,130,SoC (control)
+ONC-2025-02,ONC-2025-02-0126,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,N,113,29,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0039,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MODERATE,NOT RELATED,N,70,90,SoC (control)
+ONC-2025-02,ONC-2025-02-0128,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,16,74,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0156,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,25,69,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0100,Nausea,Nausea,Gastrointestinal disorders,MILD,NOT RELATED,N,101,155,SoC (control)
+ONC-2025-02,ONC-2025-02-0149,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,75,5,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0093,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,NOT RELATED,N,85,31,SoC (control)
+ONC-2025-02,ONC-2025-02-0048,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,RELATED,N,75,39,SoC (control)
+ONC-2025-02,ONC-2025-02-0140,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",SEVERE,RELATED,N,21,167,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0141,Stomatitis,Stomatitis,Gastrointestinal disorders,SEVERE,RELATED,N,96,53,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0078,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,39,53,SoC (control)
+ONC-2025-02,ONC-2025-02-0048,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,139,9,SoC (control)
+ONC-2025-02,ONC-2025-02-0118,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,67,119,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0067,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,55,89,SoC (control)
+ONC-2025-02,ONC-2025-02-0091,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,97,128,SoC (control)
+ONC-2025-02,ONC-2025-02-0058,Diarrhoea,Diarrhoea,Gastrointestinal disorders,SEVERE,NOT RELATED,N,76,54,SoC (control)
+ONC-2025-02,ONC-2025-02-0135,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,50,8,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0091,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,35,142,SoC (control)
+ONC-2025-02,ONC-2025-02-0123,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,36,91,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0121,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,RELATED,N,66,89,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0163,Asthenia,Asthenia,General disorders,MILD,RELATED,N,70,43,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0092,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,6,26,SoC (control)
+ONC-2025-02,ONC-2025-02-0131,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,159,38,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0001,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,92,146,SoC (control)
+ONC-2025-02,ONC-2025-02-0064,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,84,86,SoC (control)
+ONC-2025-02,ONC-2025-02-0097,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,135,122,SoC (control)
+ONC-2025-02,ONC-2025-02-0127,Asthenia,Asthenia,General disorders,MILD,NOT RELATED,N,91,138,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0102,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,RELATED,N,46,29,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0152,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,24,80,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0054,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,NOT RELATED,N,20,9,SoC (control)
+ONC-2025-02,ONC-2025-02-0060,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,SEVERE,NOT RELATED,N,69,53,SoC (control)
+ONC-2025-02,ONC-2025-02-0140,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,97,102,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0177,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,103,155,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0101,Nasopharyngitis,Nasopharyngitis,Infections and infestations,SEVERE,RELATED,N,47,91,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0115,Fatigue,Fatigue,General disorders,SEVERE,RELATED,N,134,166,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0166,Fatigue,Fatigue,General disorders,SEVERE,RELATED,N,154,50,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0136,Neutropenia,Neutropenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,18,30,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0153,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,RELATED,N,25,146,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0099,Pneumonia,Pneumonia,Infections and infestations,MODERATE,NOT RELATED,N,49,64,SoC (control)
+ONC-2025-02,ONC-2025-02-0109,Pneumonia,Pneumonia,Infections and infestations,MILD,NOT RELATED,N,16,91,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0187,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,RELATED,N,19,126,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0119,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,107,35,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0182,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,55,18,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0132,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,33,22,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0157,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,130,80,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0150,Asthenia,Asthenia,General disorders,MILD,NOT RELATED,N,54,50,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0173,Vomiting,Vomiting,Gastrointestinal disorders,MILD,RELATED,Y,116,22,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0053,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,NOT RELATED,Y,34,82,SoC (control)
+ONC-2025-02,ONC-2025-02-0115,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,102,142,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0105,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,RELATED,N,130,139,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0068,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,124,4,SoC (control)
+ONC-2025-02,ONC-2025-02-0061,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,94,107,SoC (control)
+ONC-2025-02,ONC-2025-02-0073,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,16,41,SoC (control)
+ONC-2025-02,ONC-2025-02-0118,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,150,61,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0138,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,69,156,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0153,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,RELATED,N,145,67,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0005,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MILD,NOT RELATED,N,17,102,SoC (control)
+ONC-2025-02,ONC-2025-02-0161,Neutropenia,Neutropenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,121,146,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0054,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,21,72,SoC (control)
+ONC-2025-02,ONC-2025-02-0037,Neutropenia,Neutropenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,75,64,SoC (control)
+ONC-2025-02,ONC-2025-02-0155,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,108,66,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0030,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,88,162,SoC (control)
+ONC-2025-02,ONC-2025-02-0088,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,NOT RELATED,Y,123,114,SoC (control)
+ONC-2025-02,ONC-2025-02-0111,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,5,98,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0090,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,128,100,SoC (control)
+ONC-2025-02,ONC-2025-02-0033,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,87,112,SoC (control)
+ONC-2025-02,ONC-2025-02-0021,Vomiting,Vomiting,Gastrointestinal disorders,MILD,RELATED,N,158,89,SoC (control)
+ONC-2025-02,ONC-2025-02-0186,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,RELATED,N,137,142,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0089,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,27,154,SoC (control)
+ONC-2025-02,ONC-2025-02-0039,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,21,12,SoC (control)
+ONC-2025-02,ONC-2025-02-0092,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,66,81,SoC (control)
+ONC-2025-02,ONC-2025-02-0180,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,NOT RELATED,N,4,125,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0101,Nasopharyngitis,Nasopharyngitis,Infections and infestations,SEVERE,NOT RELATED,N,147,86,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0081,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,122,92,SoC (control)
+ONC-2025-02,ONC-2025-02-0199,Asthenia,Asthenia,General disorders,MILD,RELATED,Y,41,51,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0068,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MODERATE,NOT RELATED,N,7,138,SoC (control)
+ONC-2025-02,ONC-2025-02-0136,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,6,70,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0187,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,RELATED,N,29,94,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0164,Pneumonia,Pneumonia,Infections and infestations,MODERATE,RELATED,N,98,124,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0168,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,RELATED,N,154,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0014,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,27,25,SoC (control)
+ONC-2025-02,ONC-2025-02-0103,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,139,166,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0004,Headache,Headache,Nervous system disorders,MILD,NOT RELATED,N,120,34,SoC (control)
+ONC-2025-02,ONC-2025-02-0171,Anaemia,Anaemia,Blood and lymphatic system disorders,MILD,RELATED,N,101,87,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0191,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,76,150,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0153,Fatigue,Fatigue,General disorders,MODERATE,RELATED,N,144,74,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0124,Asthenia,Asthenia,General disorders,MILD,RELATED,N,15,22,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0103,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,RELATED,N,113,99,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0005,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,SEVERE,RELATED,N,69,149,SoC (control)
+ONC-2025-02,ONC-2025-02-0077,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,154,150,SoC (control)
+ONC-2025-02,ONC-2025-02-0078,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MILD,NOT RELATED,N,123,27,SoC (control)
+ONC-2025-02,ONC-2025-02-0025,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,122,149,SoC (control)
+ONC-2025-02,ONC-2025-02-0133,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,RELATED,N,42,88,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0137,Headache,Headache,Nervous system disorders,MILD,RELATED,N,143,161,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0152,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,NOT RELATED,N,143,49,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0020,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,93,24,SoC (control)
+ONC-2025-02,ONC-2025-02-0097,Stomatitis,Stomatitis,Gastrointestinal disorders,MILD,NOT RELATED,N,92,150,SoC (control)
+ONC-2025-02,ONC-2025-02-0060,Fatigue,Fatigue,General disorders,MILD,NOT RELATED,N,134,64,SoC (control)
+ONC-2025-02,ONC-2025-02-0188,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,90,2,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0178,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,48,43,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0029,Headache,Headache,Nervous system disorders,MODERATE,RELATED,N,158,108,SoC (control)
+ONC-2025-02,ONC-2025-02-0026,Vomiting,Vomiting,Gastrointestinal disorders,MODERATE,NOT RELATED,N,155,59,SoC (control)
+ONC-2025-02,ONC-2025-02-0122,Asthenia,Asthenia,General disorders,MILD,RELATED,N,82,91,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0103,Asthenia,Asthenia,General disorders,MODERATE,NOT RELATED,N,155,112,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0144,Stomatitis,Stomatitis,Gastrointestinal disorders,MODERATE,NOT RELATED,N,140,96,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0086,Headache,Headache,Nervous system disorders,MODERATE,NOT RELATED,N,44,156,SoC (control)
+ONC-2025-02,ONC-2025-02-0111,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,NOT RELATED,N,95,73,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0045,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MILD,RELATED,N,88,113,SoC (control)
+ONC-2025-02,ONC-2025-02-0107,Oedema Peripheral,Oedema Peripheral,General disorders,MILD,RELATED,N,74,91,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0139,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,99,128,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0116,Asthenia,Asthenia,General disorders,MILD,RELATED,N,92,20,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0195,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MILD,RELATED,N,21,99,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0041,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,148,92,SoC (control)
+ONC-2025-02,ONC-2025-02-0081,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,123,4,SoC (control)
+ONC-2025-02,ONC-2025-02-0017,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,128,95,SoC (control)
+ONC-2025-02,ONC-2025-02-0073,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,10,120,SoC (control)
+ONC-2025-02,ONC-2025-02-0152,Dysgeusia,Dysgeusia,Nervous system disorders,MILD,RELATED,N,19,6,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0117,Nausea,Nausea,Gastrointestinal disorders,MILD,RELATED,N,125,157,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0123,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,RELATED,N,20,130,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0030,Asthenia,Asthenia,General disorders,MODERATE,NOT RELATED,N,83,79,SoC (control)
+ONC-2025-02,ONC-2025-02-0081,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,41,101,SoC (control)
+ONC-2025-02,ONC-2025-02-0143,Headache,Headache,Nervous system disorders,MILD,RELATED,N,27,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0159,Fatigue,Fatigue,General disorders,MILD,NOT RELATED,Y,42,67,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0108,Asthenia,Asthenia,General disorders,MILD,RELATED,N,108,85,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0164,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,130,153,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0168,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,SEVERE,RELATED,N,42,147,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0023,Anaemia,Anaemia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,119,98,SoC (control)
+ONC-2025-02,ONC-2025-02-0126,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,RELATED,N,8,81,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0099,Headache,Headache,Nervous system disorders,SEVERE,RELATED,N,63,110,SoC (control)
+ONC-2025-02,ONC-2025-02-0110,Pneumonia,Pneumonia,Infections and infestations,SEVERE,RELATED,N,77,98,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0100,Fatigue,Fatigue,General disorders,MILD,RELATED,N,139,150,SoC (control)
+ONC-2025-02,ONC-2025-02-0159,Pneumonia,Pneumonia,Infections and infestations,MILD,RELATED,N,143,136,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0041,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,52,4,SoC (control)
+ONC-2025-02,ONC-2025-02-0015,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MILD,RELATED,N,31,41,SoC (control)
+ONC-2025-02,ONC-2025-02-0190,Epistaxis,Epistaxis,"Respiratory, thoracic and mediastinal disorders",MODERATE,NOT RELATED,N,84,29,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0029,Asthenia,Asthenia,General disorders,MODERATE,RELATED,N,95,73,SoC (control)
+ONC-2025-02,ONC-2025-02-0030,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,109,127,SoC (control)
+ONC-2025-02,ONC-2025-02-0188,Oedema Peripheral,Oedema Peripheral,General disorders,MODERATE,RELATED,N,91,94,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0117,Nasopharyngitis,Nasopharyngitis,Infections and infestations,SEVERE,RELATED,N,106,139,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0200,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MILD,NOT RELATED,N,136,85,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0051,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,3,133,SoC (control)
+ONC-2025-02,ONC-2025-02-0105,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,144,2,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0176,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,63,154,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0191,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,57,50,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0192,Headache,Headache,Nervous system disorders,MILD,RELATED,N,128,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0159,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,114,47,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0069,Dyspnoea,Dyspnoea,"Respiratory, thoracic and mediastinal disorders",SEVERE,RELATED,N,138,9,SoC (control)
+ONC-2025-02,ONC-2025-02-0181,Asthenia,Asthenia,General disorders,MILD,RELATED,N,71,52,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0110,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,NOT RELATED,N,89,165,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0093,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,RELATED,N,66,37,SoC (control)
+ONC-2025-02,ONC-2025-02-0157,Diarrhoea,Diarrhoea,Gastrointestinal disorders,MODERATE,NOT RELATED,N,135,23,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0190,Asthenia,Asthenia,General disorders,MILD,RELATED,N,144,141,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0109,Decreased Appetite,Decreased Appetite,Metabolism and nutrition disorders,MODERATE,RELATED,N,150,37,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0131,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MILD,RELATED,N,67,36,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0061,Hypomagnesaemia,Hypomagnesaemia,Metabolism and nutrition disorders,MODERATE,NOT RELATED,N,150,167,SoC (control)
+ONC-2025-02,ONC-2025-02-0130,Asthenia,Asthenia,General disorders,MILD,NOT RELATED,N,123,18,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0126,Cough,Cough,"Respiratory, thoracic and mediastinal disorders",MILD,RELATED,N,143,147,ONC-220 + SoC
+ONC-2025-02,ONC-2025-02-0100,Peripheral Sensory Neuropathy,Peripheral Sensory Neuropathy,Nervous system disorders,MODERATE,RELATED,N,36,48,SoC (control)
+ONC-2025-02,ONC-2025-02-0060,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,4,41,SoC (control)
+ONC-2025-02,ONC-2025-02-0072,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,NOT RELATED,N,54,2,SoC (control)
+ONC-2025-02,ONC-2025-02-0046,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,SEVERE,RELATED,Y,30,67,SoC (control)
+ONC-2025-02,ONC-2025-02-0078,Neutropenia,Neutropenia,Blood and lymphatic system disorders,MODERATE,RELATED,N,138,138,SoC (control)
+ONC-2025-02,ONC-2025-02-0075,Fatigue,Fatigue,General disorders,MODERATE,RELATED,N,152,93,SoC (control)
+ONC-2025-02,ONC-2025-02-0099,Thrombocytopenia,Thrombocytopenia,Blood and lymphatic system disorders,MODERATE,NOT RELATED,N,123,54,SoC (control)
+ONC-2025-02,ONC-2025-02-0169,Nasopharyngitis,Nasopharyngitis,Infections and infestations,MILD,RELATED,N,55,103,ONC-220 + SoC

@@ -1,0 +1,201 @@
+STUDYID,USUBJID,PARAMCD,PARAM,AVAL,AVALU,CNSR,EVNTDESC,ARM,AGE,SEX
+ONC-2025-02,ONC-2025-02-0001,PFS,Progression-Free Survival (months),6.98,MONTHS,0,Death,SoC (control),47,F
+ONC-2025-02,ONC-2025-02-0002,PFS,Progression-Free Survival (months),0.81,MONTHS,0,Progressive disease,SoC (control),55,F
+ONC-2025-02,ONC-2025-02-0003,PFS,Progression-Free Survival (months),0.71,MONTHS,0,Death,SoC (control),72,F
+ONC-2025-02,ONC-2025-02-0004,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),49,F
+ONC-2025-02,ONC-2025-02-0005,PFS,Progression-Free Survival (months),4.97,MONTHS,0,Progressive disease,SoC (control),57,M
+ONC-2025-02,ONC-2025-02-0006,PFS,Progression-Free Survival (months),15.38,MONTHS,0,Progressive disease,SoC (control),70,M
+ONC-2025-02,ONC-2025-02-0007,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),77,F
+ONC-2025-02,ONC-2025-02-0008,PFS,Progression-Free Survival (months),3.97,MONTHS,0,Progressive disease,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0009,PFS,Progression-Free Survival (months),4.2,MONTHS,0,Progressive disease,SoC (control),57,M
+ONC-2025-02,ONC-2025-02-0010,PFS,Progression-Free Survival (months),7.7,MONTHS,0,Progressive disease,SoC (control),65,M
+ONC-2025-02,ONC-2025-02-0011,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),74,M
+ONC-2025-02,ONC-2025-02-0012,PFS,Progression-Free Survival (months),2.63,MONTHS,0,Progressive disease,SoC (control),61,F
+ONC-2025-02,ONC-2025-02-0013,PFS,Progression-Free Survival (months),11.77,MONTHS,0,Progressive disease,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0014,PFS,Progression-Free Survival (months),1.76,MONTHS,0,Death,SoC (control),74,M
+ONC-2025-02,ONC-2025-02-0015,PFS,Progression-Free Survival (months),2.54,MONTHS,0,Progressive disease,SoC (control),41,M
+ONC-2025-02,ONC-2025-02-0016,PFS,Progression-Free Survival (months),1.99,MONTHS,0,Death,SoC (control),68,M
+ONC-2025-02,ONC-2025-02-0017,PFS,Progression-Free Survival (months),6.25,MONTHS,1,Censored — withdrawn lost to follow-up,SoC (control),58,M
+ONC-2025-02,ONC-2025-02-0018,PFS,Progression-Free Survival (months),13.86,MONTHS,0,Death,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0019,PFS,Progression-Free Survival (months),4.11,MONTHS,0,Progressive disease,SoC (control),82,M
+ONC-2025-02,ONC-2025-02-0020,PFS,Progression-Free Survival (months),3.05,MONTHS,0,Progressive disease,SoC (control),50,M
+ONC-2025-02,ONC-2025-02-0021,PFS,Progression-Free Survival (months),1.4,MONTHS,0,Progressive disease,SoC (control),64,M
+ONC-2025-02,ONC-2025-02-0022,PFS,Progression-Free Survival (months),9.07,MONTHS,0,Progressive disease,SoC (control),77,F
+ONC-2025-02,ONC-2025-02-0023,PFS,Progression-Free Survival (months),7.37,MONTHS,0,Death,SoC (control),74,F
+ONC-2025-02,ONC-2025-02-0024,PFS,Progression-Free Survival (months),4.4,MONTHS,0,Progressive disease,SoC (control),66,F
+ONC-2025-02,ONC-2025-02-0025,PFS,Progression-Free Survival (months),11.0,MONTHS,0,Progressive disease,SoC (control),50,M
+ONC-2025-02,ONC-2025-02-0026,PFS,Progression-Free Survival (months),20.51,MONTHS,0,Progressive disease,SoC (control),58,M
+ONC-2025-02,ONC-2025-02-0027,PFS,Progression-Free Survival (months),1.23,MONTHS,0,Progressive disease,SoC (control),53,M
+ONC-2025-02,ONC-2025-02-0028,PFS,Progression-Free Survival (months),2.68,MONTHS,0,Progressive disease,SoC (control),64,M
+ONC-2025-02,ONC-2025-02-0029,PFS,Progression-Free Survival (months),3.55,MONTHS,0,Progressive disease,SoC (control),60,F
+ONC-2025-02,ONC-2025-02-0030,PFS,Progression-Free Survival (months),0.84,MONTHS,0,Progressive disease,SoC (control),43,F
+ONC-2025-02,ONC-2025-02-0031,PFS,Progression-Free Survival (months),14.12,MONTHS,0,Progressive disease,SoC (control),55,F
+ONC-2025-02,ONC-2025-02-0032,PFS,Progression-Free Survival (months),5.21,MONTHS,0,Progressive disease,SoC (control),57,F
+ONC-2025-02,ONC-2025-02-0033,PFS,Progression-Free Survival (months),19.55,MONTHS,0,Progressive disease,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0034,PFS,Progression-Free Survival (months),12.11,MONTHS,0,Progressive disease,SoC (control),65,M
+ONC-2025-02,ONC-2025-02-0035,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0036,PFS,Progression-Free Survival (months),1.67,MONTHS,0,Progressive disease,SoC (control),76,F
+ONC-2025-02,ONC-2025-02-0037,PFS,Progression-Free Survival (months),4.72,MONTHS,0,Death,SoC (control),74,M
+ONC-2025-02,ONC-2025-02-0038,PFS,Progression-Free Survival (months),2.73,MONTHS,0,Progressive disease,SoC (control),54,F
+ONC-2025-02,ONC-2025-02-0039,PFS,Progression-Free Survival (months),18.77,MONTHS,0,Progressive disease,SoC (control),54,M
+ONC-2025-02,ONC-2025-02-0040,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),68,M
+ONC-2025-02,ONC-2025-02-0041,PFS,Progression-Free Survival (months),0.08,MONTHS,0,Progressive disease,SoC (control),66,F
+ONC-2025-02,ONC-2025-02-0042,PFS,Progression-Free Survival (months),2.53,MONTHS,0,Progressive disease,SoC (control),60,M
+ONC-2025-02,ONC-2025-02-0043,PFS,Progression-Free Survival (months),2.66,MONTHS,0,Progressive disease,SoC (control),52,F
+ONC-2025-02,ONC-2025-02-0044,PFS,Progression-Free Survival (months),7.05,MONTHS,0,Progressive disease,SoC (control),75,F
+ONC-2025-02,ONC-2025-02-0045,PFS,Progression-Free Survival (months),19.46,MONTHS,0,Progressive disease,SoC (control),54,M
+ONC-2025-02,ONC-2025-02-0046,PFS,Progression-Free Survival (months),2.14,MONTHS,0,Progressive disease,SoC (control),50,M
+ONC-2025-02,ONC-2025-02-0047,PFS,Progression-Free Survival (months),6.98,MONTHS,0,Progressive disease,SoC (control),76,M
+ONC-2025-02,ONC-2025-02-0048,PFS,Progression-Free Survival (months),0.58,MONTHS,0,Progressive disease,SoC (control),69,F
+ONC-2025-02,ONC-2025-02-0049,PFS,Progression-Free Survival (months),2.15,MONTHS,0,Progressive disease,SoC (control),59,F
+ONC-2025-02,ONC-2025-02-0050,PFS,Progression-Free Survival (months),0.54,MONTHS,0,Progressive disease,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0051,PFS,Progression-Free Survival (months),10.57,MONTHS,0,Death,SoC (control),68,M
+ONC-2025-02,ONC-2025-02-0052,PFS,Progression-Free Survival (months),9.01,MONTHS,0,Progressive disease,SoC (control),46,F
+ONC-2025-02,ONC-2025-02-0053,PFS,Progression-Free Survival (months),6.56,MONTHS,0,Progressive disease,SoC (control),53,M
+ONC-2025-02,ONC-2025-02-0054,PFS,Progression-Free Survival (months),2.87,MONTHS,0,Progressive disease,SoC (control),38,M
+ONC-2025-02,ONC-2025-02-0055,PFS,Progression-Free Survival (months),8.16,MONTHS,0,Progressive disease,SoC (control),54,M
+ONC-2025-02,ONC-2025-02-0056,PFS,Progression-Free Survival (months),2.86,MONTHS,1,Censored — withdrawn lost to follow-up,SoC (control),66,F
+ONC-2025-02,ONC-2025-02-0057,PFS,Progression-Free Survival (months),4.65,MONTHS,0,Progressive disease,SoC (control),64,M
+ONC-2025-02,ONC-2025-02-0058,PFS,Progression-Free Survival (months),12.05,MONTHS,0,Death,SoC (control),71,F
+ONC-2025-02,ONC-2025-02-0059,PFS,Progression-Free Survival (months),21.87,MONTHS,0,Progressive disease,SoC (control),61,F
+ONC-2025-02,ONC-2025-02-0060,PFS,Progression-Free Survival (months),8.22,MONTHS,0,Progressive disease,SoC (control),61,F
+ONC-2025-02,ONC-2025-02-0061,PFS,Progression-Free Survival (months),6.28,MONTHS,0,Death,SoC (control),84,M
+ONC-2025-02,ONC-2025-02-0062,PFS,Progression-Free Survival (months),3.18,MONTHS,0,Progressive disease,SoC (control),58,F
+ONC-2025-02,ONC-2025-02-0063,PFS,Progression-Free Survival (months),1.74,MONTHS,0,Death,SoC (control),66,F
+ONC-2025-02,ONC-2025-02-0064,PFS,Progression-Free Survival (months),11.89,MONTHS,0,Progressive disease,SoC (control),57,F
+ONC-2025-02,ONC-2025-02-0065,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),70,F
+ONC-2025-02,ONC-2025-02-0066,PFS,Progression-Free Survival (months),1.58,MONTHS,0,Progressive disease,SoC (control),53,M
+ONC-2025-02,ONC-2025-02-0067,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0068,PFS,Progression-Free Survival (months),15.28,MONTHS,0,Progressive disease,SoC (control),77,M
+ONC-2025-02,ONC-2025-02-0069,PFS,Progression-Free Survival (months),1.3,MONTHS,0,Death,SoC (control),58,M
+ONC-2025-02,ONC-2025-02-0070,PFS,Progression-Free Survival (months),4.11,MONTHS,0,Progressive disease,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0071,PFS,Progression-Free Survival (months),9.67,MONTHS,0,Progressive disease,SoC (control),77,M
+ONC-2025-02,ONC-2025-02-0072,PFS,Progression-Free Survival (months),2.9,MONTHS,0,Progressive disease,SoC (control),53,M
+ONC-2025-02,ONC-2025-02-0073,PFS,Progression-Free Survival (months),14.27,MONTHS,0,Progressive disease,SoC (control),56,F
+ONC-2025-02,ONC-2025-02-0074,PFS,Progression-Free Survival (months),1.72,MONTHS,0,Progressive disease,SoC (control),60,M
+ONC-2025-02,ONC-2025-02-0075,PFS,Progression-Free Survival (months),15.96,MONTHS,0,Progressive disease,SoC (control),55,M
+ONC-2025-02,ONC-2025-02-0076,PFS,Progression-Free Survival (months),11.67,MONTHS,0,Death,SoC (control),34,F
+ONC-2025-02,ONC-2025-02-0077,PFS,Progression-Free Survival (months),1.3,MONTHS,0,Progressive disease,SoC (control),63,F
+ONC-2025-02,ONC-2025-02-0078,PFS,Progression-Free Survival (months),2.17,MONTHS,0,Progressive disease,SoC (control),79,M
+ONC-2025-02,ONC-2025-02-0079,PFS,Progression-Free Survival (months),12.01,MONTHS,0,Progressive disease,SoC (control),60,M
+ONC-2025-02,ONC-2025-02-0080,PFS,Progression-Free Survival (months),5.36,MONTHS,0,Progressive disease,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0081,PFS,Progression-Free Survival (months),7.49,MONTHS,0,Progressive disease,SoC (control),51,M
+ONC-2025-02,ONC-2025-02-0082,PFS,Progression-Free Survival (months),9.31,MONTHS,0,Progressive disease,SoC (control),71,F
+ONC-2025-02,ONC-2025-02-0083,PFS,Progression-Free Survival (months),0.9,MONTHS,0,Death,SoC (control),56,M
+ONC-2025-02,ONC-2025-02-0084,PFS,Progression-Free Survival (months),11.62,MONTHS,0,Death,SoC (control),46,M
+ONC-2025-02,ONC-2025-02-0085,PFS,Progression-Free Survival (months),5.39,MONTHS,0,Progressive disease,SoC (control),61,F
+ONC-2025-02,ONC-2025-02-0086,PFS,Progression-Free Survival (months),7.28,MONTHS,0,Progressive disease,SoC (control),49,F
+ONC-2025-02,ONC-2025-02-0087,PFS,Progression-Free Survival (months),22.53,MONTHS,0,Progressive disease,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0088,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),50,F
+ONC-2025-02,ONC-2025-02-0089,PFS,Progression-Free Survival (months),16.76,MONTHS,0,Death,SoC (control),77,M
+ONC-2025-02,ONC-2025-02-0090,PFS,Progression-Free Survival (months),0.31,MONTHS,0,Progressive disease,SoC (control),67,F
+ONC-2025-02,ONC-2025-02-0091,PFS,Progression-Free Survival (months),2.73,MONTHS,0,Progressive disease,SoC (control),78,F
+ONC-2025-02,ONC-2025-02-0092,PFS,Progression-Free Survival (months),7.51,MONTHS,0,Death,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0093,PFS,Progression-Free Survival (months),12.14,MONTHS,0,Progressive disease,SoC (control),59,M
+ONC-2025-02,ONC-2025-02-0094,PFS,Progression-Free Survival (months),14.09,MONTHS,0,Progressive disease,SoC (control),67,M
+ONC-2025-02,ONC-2025-02-0095,PFS,Progression-Free Survival (months),8.8,MONTHS,0,Progressive disease,SoC (control),50,M
+ONC-2025-02,ONC-2025-02-0096,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,SoC (control),64,F
+ONC-2025-02,ONC-2025-02-0097,PFS,Progression-Free Survival (months),17.29,MONTHS,0,Progressive disease,SoC (control),44,F
+ONC-2025-02,ONC-2025-02-0098,PFS,Progression-Free Survival (months),22.71,MONTHS,0,Progressive disease,SoC (control),61,M
+ONC-2025-02,ONC-2025-02-0099,PFS,Progression-Free Survival (months),3.09,MONTHS,0,Progressive disease,SoC (control),75,M
+ONC-2025-02,ONC-2025-02-0100,PFS,Progression-Free Survival (months),11.67,MONTHS,0,Death,SoC (control),48,F
+ONC-2025-02,ONC-2025-02-0101,PFS,Progression-Free Survival (months),16.89,MONTHS,0,Progressive disease,ONC-220 + SoC,68,F
+ONC-2025-02,ONC-2025-02-0102,PFS,Progression-Free Survival (months),0.34,MONTHS,0,Progressive disease,ONC-220 + SoC,63,M
+ONC-2025-02,ONC-2025-02-0103,PFS,Progression-Free Survival (months),0.63,MONTHS,0,Progressive disease,ONC-220 + SoC,69,M
+ONC-2025-02,ONC-2025-02-0104,PFS,Progression-Free Survival (months),2.74,MONTHS,0,Death,ONC-220 + SoC,75,M
+ONC-2025-02,ONC-2025-02-0105,PFS,Progression-Free Survival (months),19.45,MONTHS,0,Progressive disease,ONC-220 + SoC,57,F
+ONC-2025-02,ONC-2025-02-0106,PFS,Progression-Free Survival (months),11.99,MONTHS,0,Progressive disease,ONC-220 + SoC,69,M
+ONC-2025-02,ONC-2025-02-0107,PFS,Progression-Free Survival (months),14.6,MONTHS,0,Death,ONC-220 + SoC,68,F
+ONC-2025-02,ONC-2025-02-0108,PFS,Progression-Free Survival (months),5.58,MONTHS,0,Progressive disease,ONC-220 + SoC,73,F
+ONC-2025-02,ONC-2025-02-0109,PFS,Progression-Free Survival (months),6.03,MONTHS,0,Death,ONC-220 + SoC,63,F
+ONC-2025-02,ONC-2025-02-0110,PFS,Progression-Free Survival (months),5.9,MONTHS,0,Progressive disease,ONC-220 + SoC,73,M
+ONC-2025-02,ONC-2025-02-0111,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,61,F
+ONC-2025-02,ONC-2025-02-0112,PFS,Progression-Free Survival (months),18.72,MONTHS,0,Death,ONC-220 + SoC,46,F
+ONC-2025-02,ONC-2025-02-0113,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,54,M
+ONC-2025-02,ONC-2025-02-0114,PFS,Progression-Free Survival (months),13.89,MONTHS,1,Censored — withdrawn lost to follow-up,ONC-220 + SoC,77,M
+ONC-2025-02,ONC-2025-02-0115,PFS,Progression-Free Survival (months),14.81,MONTHS,0,Progressive disease,ONC-220 + SoC,45,M
+ONC-2025-02,ONC-2025-02-0116,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,65,M
+ONC-2025-02,ONC-2025-02-0117,PFS,Progression-Free Survival (months),8.14,MONTHS,0,Progressive disease,ONC-220 + SoC,67,F
+ONC-2025-02,ONC-2025-02-0118,PFS,Progression-Free Survival (months),8.48,MONTHS,0,Progressive disease,ONC-220 + SoC,67,F
+ONC-2025-02,ONC-2025-02-0119,PFS,Progression-Free Survival (months),3.23,MONTHS,0,Death,ONC-220 + SoC,48,F
+ONC-2025-02,ONC-2025-02-0120,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,40,M
+ONC-2025-02,ONC-2025-02-0121,PFS,Progression-Free Survival (months),11.42,MONTHS,0,Progressive disease,ONC-220 + SoC,60,M
+ONC-2025-02,ONC-2025-02-0122,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,55,F
+ONC-2025-02,ONC-2025-02-0123,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,66,F
+ONC-2025-02,ONC-2025-02-0124,PFS,Progression-Free Survival (months),21.11,MONTHS,0,Progressive disease,ONC-220 + SoC,71,F
+ONC-2025-02,ONC-2025-02-0125,PFS,Progression-Free Survival (months),9.15,MONTHS,0,Death,ONC-220 + SoC,50,M
+ONC-2025-02,ONC-2025-02-0126,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,38,M
+ONC-2025-02,ONC-2025-02-0127,PFS,Progression-Free Survival (months),23.47,MONTHS,0,Death,ONC-220 + SoC,68,M
+ONC-2025-02,ONC-2025-02-0128,PFS,Progression-Free Survival (months),7.05,MONTHS,0,Progressive disease,ONC-220 + SoC,77,M
+ONC-2025-02,ONC-2025-02-0129,PFS,Progression-Free Survival (months),4.7,MONTHS,0,Progressive disease,ONC-220 + SoC,56,F
+ONC-2025-02,ONC-2025-02-0130,PFS,Progression-Free Survival (months),17.58,MONTHS,0,Progressive disease,ONC-220 + SoC,73,M
+ONC-2025-02,ONC-2025-02-0131,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,58,F
+ONC-2025-02,ONC-2025-02-0132,PFS,Progression-Free Survival (months),20.55,MONTHS,0,Progressive disease,ONC-220 + SoC,71,F
+ONC-2025-02,ONC-2025-02-0133,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,66,M
+ONC-2025-02,ONC-2025-02-0134,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,78,F
+ONC-2025-02,ONC-2025-02-0135,PFS,Progression-Free Survival (months),9.98,MONTHS,0,Death,ONC-220 + SoC,77,M
+ONC-2025-02,ONC-2025-02-0136,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,52,F
+ONC-2025-02,ONC-2025-02-0137,PFS,Progression-Free Survival (months),16.65,MONTHS,0,Progressive disease,ONC-220 + SoC,71,M
+ONC-2025-02,ONC-2025-02-0138,PFS,Progression-Free Survival (months),1.32,MONTHS,0,Progressive disease,ONC-220 + SoC,69,F
+ONC-2025-02,ONC-2025-02-0139,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,62,F
+ONC-2025-02,ONC-2025-02-0140,PFS,Progression-Free Survival (months),7.89,MONTHS,0,Death,ONC-220 + SoC,61,F
+ONC-2025-02,ONC-2025-02-0141,PFS,Progression-Free Survival (months),11.7,MONTHS,1,Censored — withdrawn lost to follow-up,ONC-220 + SoC,64,F
+ONC-2025-02,ONC-2025-02-0142,PFS,Progression-Free Survival (months),10.64,MONTHS,0,Progressive disease,ONC-220 + SoC,70,M
+ONC-2025-02,ONC-2025-02-0143,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,58,M
+ONC-2025-02,ONC-2025-02-0144,PFS,Progression-Free Survival (months),21.1,MONTHS,0,Progressive disease,ONC-220 + SoC,53,F
+ONC-2025-02,ONC-2025-02-0145,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,50,F
+ONC-2025-02,ONC-2025-02-0146,PFS,Progression-Free Survival (months),11.9,MONTHS,0,Progressive disease,ONC-220 + SoC,84,M
+ONC-2025-02,ONC-2025-02-0147,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,44,M
+ONC-2025-02,ONC-2025-02-0148,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,66,M
+ONC-2025-02,ONC-2025-02-0149,PFS,Progression-Free Survival (months),3.32,MONTHS,0,Death,ONC-220 + SoC,62,M
+ONC-2025-02,ONC-2025-02-0150,PFS,Progression-Free Survival (months),13.2,MONTHS,1,Censored — withdrawn lost to follow-up,ONC-220 + SoC,43,M
+ONC-2025-02,ONC-2025-02-0151,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,50,F
+ONC-2025-02,ONC-2025-02-0152,PFS,Progression-Free Survival (months),12.89,MONTHS,0,Progressive disease,ONC-220 + SoC,69,M
+ONC-2025-02,ONC-2025-02-0153,PFS,Progression-Free Survival (months),2.27,MONTHS,0,Death,ONC-220 + SoC,64,F
+ONC-2025-02,ONC-2025-02-0154,PFS,Progression-Free Survival (months),18.83,MONTHS,0,Progressive disease,ONC-220 + SoC,50,M
+ONC-2025-02,ONC-2025-02-0155,PFS,Progression-Free Survival (months),5.98,MONTHS,0,Progressive disease,ONC-220 + SoC,79,M
+ONC-2025-02,ONC-2025-02-0156,PFS,Progression-Free Survival (months),7.93,MONTHS,0,Progressive disease,ONC-220 + SoC,66,F
+ONC-2025-02,ONC-2025-02-0157,PFS,Progression-Free Survival (months),6.51,MONTHS,0,Progressive disease,ONC-220 + SoC,62,F
+ONC-2025-02,ONC-2025-02-0158,PFS,Progression-Free Survival (months),2.78,MONTHS,0,Progressive disease,ONC-220 + SoC,65,F
+ONC-2025-02,ONC-2025-02-0159,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,75,F
+ONC-2025-02,ONC-2025-02-0160,PFS,Progression-Free Survival (months),17.1,MONTHS,0,Progressive disease,ONC-220 + SoC,77,M
+ONC-2025-02,ONC-2025-02-0161,PFS,Progression-Free Survival (months),0.32,MONTHS,0,Death,ONC-220 + SoC,69,M
+ONC-2025-02,ONC-2025-02-0162,PFS,Progression-Free Survival (months),12.26,MONTHS,0,Death,ONC-220 + SoC,79,F
+ONC-2025-02,ONC-2025-02-0163,PFS,Progression-Free Survival (months),1.97,MONTHS,0,Progressive disease,ONC-220 + SoC,60,M
+ONC-2025-02,ONC-2025-02-0164,PFS,Progression-Free Survival (months),8.21,MONTHS,0,Progressive disease,ONC-220 + SoC,75,M
+ONC-2025-02,ONC-2025-02-0165,PFS,Progression-Free Survival (months),7.72,MONTHS,1,Censored — withdrawn lost to follow-up,ONC-220 + SoC,78,M
+ONC-2025-02,ONC-2025-02-0166,PFS,Progression-Free Survival (months),10.37,MONTHS,0,Progressive disease,ONC-220 + SoC,57,F
+ONC-2025-02,ONC-2025-02-0167,PFS,Progression-Free Survival (months),7.61,MONTHS,0,Progressive disease,ONC-220 + SoC,75,F
+ONC-2025-02,ONC-2025-02-0168,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,68,M
+ONC-2025-02,ONC-2025-02-0169,PFS,Progression-Free Survival (months),5.77,MONTHS,0,Progressive disease,ONC-220 + SoC,66,F
+ONC-2025-02,ONC-2025-02-0170,PFS,Progression-Free Survival (months),3.87,MONTHS,0,Progressive disease,ONC-220 + SoC,58,F
+ONC-2025-02,ONC-2025-02-0171,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,66,M
+ONC-2025-02,ONC-2025-02-0172,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,67,F
+ONC-2025-02,ONC-2025-02-0173,PFS,Progression-Free Survival (months),12.91,MONTHS,0,Progressive disease,ONC-220 + SoC,69,F
+ONC-2025-02,ONC-2025-02-0174,PFS,Progression-Free Survival (months),5.52,MONTHS,0,Progressive disease,ONC-220 + SoC,43,M
+ONC-2025-02,ONC-2025-02-0175,PFS,Progression-Free Survival (months),15.63,MONTHS,1,Censored — withdrawn lost to follow-up,ONC-220 + SoC,66,F
+ONC-2025-02,ONC-2025-02-0176,PFS,Progression-Free Survival (months),23.53,MONTHS,0,Progressive disease,ONC-220 + SoC,65,F
+ONC-2025-02,ONC-2025-02-0177,PFS,Progression-Free Survival (months),2.82,MONTHS,0,Progressive disease,ONC-220 + SoC,62,M
+ONC-2025-02,ONC-2025-02-0178,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,61,M
+ONC-2025-02,ONC-2025-02-0179,PFS,Progression-Free Survival (months),6.28,MONTHS,0,Progressive disease,ONC-220 + SoC,68,F
+ONC-2025-02,ONC-2025-02-0180,PFS,Progression-Free Survival (months),13.34,MONTHS,0,Progressive disease,ONC-220 + SoC,62,M
+ONC-2025-02,ONC-2025-02-0181,PFS,Progression-Free Survival (months),2.15,MONTHS,0,Progressive disease,ONC-220 + SoC,63,M
+ONC-2025-02,ONC-2025-02-0182,PFS,Progression-Free Survival (months),11.1,MONTHS,0,Progressive disease,ONC-220 + SoC,51,F
+ONC-2025-02,ONC-2025-02-0183,PFS,Progression-Free Survival (months),4.19,MONTHS,0,Progressive disease,ONC-220 + SoC,63,M
+ONC-2025-02,ONC-2025-02-0184,PFS,Progression-Free Survival (months),5.89,MONTHS,0,Progressive disease,ONC-220 + SoC,73,M
+ONC-2025-02,ONC-2025-02-0185,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,52,M
+ONC-2025-02,ONC-2025-02-0186,PFS,Progression-Free Survival (months),0.49,MONTHS,0,Death,ONC-220 + SoC,62,F
+ONC-2025-02,ONC-2025-02-0187,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,61,M
+ONC-2025-02,ONC-2025-02-0188,PFS,Progression-Free Survival (months),19.37,MONTHS,0,Progressive disease,ONC-220 + SoC,69,F
+ONC-2025-02,ONC-2025-02-0189,PFS,Progression-Free Survival (months),15.04,MONTHS,0,Progressive disease,ONC-220 + SoC,53,M
+ONC-2025-02,ONC-2025-02-0190,PFS,Progression-Free Survival (months),9.98,MONTHS,0,Progressive disease,ONC-220 + SoC,61,M
+ONC-2025-02,ONC-2025-02-0191,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,54,M
+ONC-2025-02,ONC-2025-02-0192,PFS,Progression-Free Survival (months),7.51,MONTHS,0,Progressive disease,ONC-220 + SoC,64,F
+ONC-2025-02,ONC-2025-02-0193,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,65,F
+ONC-2025-02,ONC-2025-02-0194,PFS,Progression-Free Survival (months),7.72,MONTHS,0,Progressive disease,ONC-220 + SoC,66,M
+ONC-2025-02,ONC-2025-02-0195,PFS,Progression-Free Survival (months),23.73,MONTHS,0,Progressive disease,ONC-220 + SoC,34,M
+ONC-2025-02,ONC-2025-02-0196,PFS,Progression-Free Survival (months),3.13,MONTHS,0,Progressive disease,ONC-220 + SoC,57,F
+ONC-2025-02,ONC-2025-02-0197,PFS,Progression-Free Survival (months),19.63,MONTHS,0,Progressive disease,ONC-220 + SoC,63,F
+ONC-2025-02,ONC-2025-02-0198,PFS,Progression-Free Survival (months),2.3,MONTHS,0,Progressive disease,ONC-220 + SoC,47,F
+ONC-2025-02,ONC-2025-02-0199,PFS,Progression-Free Survival (months),1.8,MONTHS,0,Progressive disease,ONC-220 + SoC,56,M
+ONC-2025-02,ONC-2025-02-0200,PFS,Progression-Free Survival (months),24.0,MONTHS,1,Censored — administrative cutoff,ONC-220 + SoC,68,M

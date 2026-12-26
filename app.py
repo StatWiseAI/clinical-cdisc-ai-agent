@@ -50,6 +50,20 @@ def ensure_examples():
     if not (EXAMPLE_DIR / "adsl.csv").exists():
         with st.spinner("Generating example study (one-time, deterministic)…"):
             synthetic_data.generate_all(EXAMPLE_DIR)
+import synthetic_onc
+
+
+ONC_DIR = Path(__file__).parent / "data" / "example_onc"
+ONC_NAMES = {"adsl.csv": "ADSL — Subject-Level Analysis Dataset",
+             "adtte.csv": "ADTTE — Progression-Free Survival (TTE)",
+             "adae.csv": "ADAE — Adverse Events"}
+
+
+def ensure_onc_examples():
+    ONC_DIR.mkdir(parents=True, exist_ok=True)
+    if not (ONC_DIR / "adsl.csv").exists():
+        with st.spinner("Generating oncology example study (one-time, deterministic)…"):
+            synthetic_onc.generate_all(ONC_DIR)
 
 
 ensure_examples()
@@ -81,9 +95,12 @@ with st.sidebar:
       <div style="color:#cfe0ee;font-size:.85rem;">Clinical · Biometrics · CDISC Agent</div>
     </div>""", unsafe_allow_html=True)
 
-    source = st.radio("Data source", ["Example study (STAT-2024-01)", "Upload my own datasets"],
-                      help="The example study is a fully simulated Phase II hypertension trial "
-                           "with four ADaM datasets. Your uploads stay in this session.")
+    source = st.radio("Data source", ["Example study — STAT-2024-01 (hypertension)",
+                                      "Example study — ONC-2025-02 (oncology, PFS survival)",
+                                      "Upload my own datasets"],
+                      help="Two fully simulated example studies: a Phase II hypertension trial "
+                           "(4 ADaM datasets) and a Phase II oncology trial with progression-free "
+                           "survival endpoints (ADSL + ADTTE + ADAE). Your uploads stay in this session.")
     st.divider()
     st.subheader("Study context (optional)")
     phase = st.selectbox("Trial phase", ["auto / not specified", "Preclinical", "Phase I", "Phase II",
@@ -105,9 +122,13 @@ with st.sidebar:
 
 datasets: dict[str, dict] = {}
 
-if source == "Example study (STAT-2024-01)":
-    for fname, label in EXAMPLE_NAMES.items():
-        df = pd.read_csv(EXAMPLE_DIR / fname)
+if source.startswith("Example study"):
+    onc = "ONC" in source
+    if onc:
+        ensure_onc_examples()
+    ex_dir, ex_names = (ONC_DIR, ONC_NAMES) if onc else (EXAMPLE_DIR, EXAMPLE_NAMES)
+    for fname, label in ex_names.items():
+        df = pd.read_csv(ex_dir / fname)
         datasets[label] = {"df": df, "kind": detect_type(df), "name": fname, "src": "example"}
 else:
     ups = st.file_uploader("Upload XPT / CSV / XLSX / PARQUET", type=["xpt", "csv", "xlsx", "parquet"],
@@ -150,8 +171,13 @@ with tab_over:
                 <div class="v">{len(df):,}</div>
                 <div style="font-size:.78rem;color:{MUTED}">rows · {df.shape[1]} cols</div></div>""",
                 unsafe_allow_html=True)
-        st.markdown("#### Active study: **STAT-2024-01** (simulated) — a 24-week Phase II trial of "
-                    "STAT-100 in hypertension, three arms, 6 sites.")
+        if "ONC" in source:
+            st.markdown("#### Active study: **ONC-2025-02** (simulated) — a Phase II randomised trial of "
+                        "ONC-220 + SoC vs SoC alone in advanced solid tumours, 2 arms, 8 sites, "
+                        "primary endpoint progression-free survival (ADTTE).")
+        else:
+            st.markdown("#### Active study: **STAT-2024-01** (simulated) — a 24-week Phase II trial of "
+                        "STAT-100 in hypertension, three arms, 6 sites.")
         adsl = next((d["df"] for d in datasets.values() if d["kind"] == "ADSL"), None)
         if adsl is not None:
             c1, c2 = st.columns(2)
@@ -320,7 +346,7 @@ with tab_ai:
             chunks = retrieve_context(knowledge_index, prompt, config.top_k) if knowledge_index else []
             with st.spinner("Thinking…"):
                 answer = answer_question(config, prompt, st.session_state.messages[-8:], chunks,
-                                         "\n\n".join(ds_ctx) if ds_ctx else "No datasets loaded.") + study_note
+                                         (("\n\n".join(ds_ctx) if ds_ctx else "No datasets loaded.") + study_note))
             st.markdown(answer)
             if chunks:
                 with st.expander("Sources"):
@@ -410,5 +436,7 @@ with tab_struct:
             st.download_button("⬇ Download template (CSV, first 5 example rows)",
                                pd.read_csv(EXAMPLE_DIR / f"{ex_name}.csv", nrows=5).to_csv(index=False).encode(),
                                f"{ex_name}_template.csv", "text/csv", key=f"tpl_{ex_name}")
-    st.caption("The four example datasets in the sidebar were simulated for this app (no real patients) and "
-               "are realistic in size and structure: ADSL 180 subjects, ADVS ≈ 4,300 rows, ADTTE 180, ADAE ≈ 350.")
+    st.caption("The sidebar example studies were simulated for this app (no real patients) and are "
+               "realistic in size and structure: STAT-2024-01 hypertension — ADSL 180 subjects, ADVS ≈ 4,300 "
+               "rows, ADTTE 180, ADAE ≈ 350; ONC-2025-02 oncology — ADSL/ADTTE 150 subjects, ADAE ≈ 300, "
+               "true median PFS 7.5 vs 11.5 months (HR ≈ 0.65).")
