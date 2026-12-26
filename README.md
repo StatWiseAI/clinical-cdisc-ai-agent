@@ -1,43 +1,61 @@
-# Clinical / Biometrics / CDISC Personal AI Agent
+# StatWise AI — Clinical / Biometrics / CDISC Agent
 
-A deployment-ready Streamlit application for a personal AI agent focused on:
-- Biometrics and clinical development workflows
-- CDISC / ADaM / SDTM / TLF questions
-- Uploaded dataset inspection (`.xpt`, `.csv`, `.xlsx`, `.parquet`)
-- Retrieval over your own SOPs, standards, SAP snippets, reviewer guides, and study docs
-- Grounded answers with visible source context
+A professional Streamlit workbench for biometrics and clinical-data teams: explore
+ADaM-style datasets with **automated statistical analyses**, get **grounded AI answers**
+over your own SOPs, and onboard your own data in minutes.
 
-## Why this stack
-This project uses **Streamlit** because it is the fastest professional path to a usable internal AI tool that one person can deploy within 5 days:
-- fast UI delivery
-- Python-only stack
-- easy file upload workflow
-- easy Docker deployment
-- simple to extend later
+Part of the **StatWise AI** analytics portfolio — statwiseai.com.
 
-## What is included
-- Deployment-ready app source code
-- Dockerfile + docker-compose
-- environment template
-- clinical system prompt
-- local document retrieval (no vector DB required)
-- XPT/ADaM/SDTM file inspection helpers
-- validation checklist
-- complete deployment guide
-- 5-day execution plan
+## What's inside
 
-## Main capabilities
-1. Chat with a biometrics / CDISC-focused AI agent
-2. Upload one or more datasets and inspect structure, key variables, and sample statistics
-3. Add internal documents to `data/knowledge/` and reindex them for grounded answers
-4. Use a local TF-IDF retrieval layer to reduce hallucinations and improve explainability
-5. Run locally or deploy with Docker
+| Tab | Content |
+|---|---|
+| **Overview** | Study snapshot: arms, N, sex/age distributions, baseline comparability |
+| **Datasets** | Per-dataset inspection: rows/cols, detected CDISC pattern, missing-value audit, preview |
+| **Statistical Analysis** | Auto-routed analyses: demographics & disposition (ADSL), efficacy profiles with Welch t-tests on change-from-baseline (BDS), Kaplan–Meier curves + multivariate log-rank (TTE), AE incidence & SOC tables (ADAE), generic profiling otherwise |
+| **AI Agent** | Chat grounded in (1) the loaded datasets, (2) the **computed analysis results** (labelled authoritative), (3) your own SOP/SAP documents via local TF-IDF retrieval with source citations |
+| **Knowledge Base** | Manage and index SOPs, SAPs, reviewer guides (PDF/MD/TXT/DOCX) |
+| **Data Structure & Templates** | The exact variables each dataset type needs, with downloadable templates |
 
-## Fastest path
-1. Copy `.env.example` to `.env`
-2. Add your model API key
-3. Put your CDISC / SOP / SAP / standards files into `data/knowledge/`
-4. Build the local index
-5. Start the app with Docker Compose
+## Example study (bundled, simulated)
 
-Full instructions: `docs/DEPLOYMENT_GUIDE.md`
+**STAT-2024-01** — a deterministic, fully simulated 24-week Phase II hypertension trial
+(180 subjects, 3 arms, 6 sites): ADSL (subject level), ADVS (≈ 4,300 vital-sign rows),
+ADTTE (overall survival), ADAE (≈ 350 adverse events). Realistic effect sizes, dropouts,
+censoring and event rates. **No real patient data.**
+
+## Run your own data
+
+Sidebar → *Upload my own datasets* → CSV / XLSX / XPT / Parquet. The agent detects the
+dataset pattern from its variables (see the Data Structure tab) and runs the matching
+analyses; AI answers stay grounded in your files and computed results.
+
+## Authentication
+
+Basic gate for internal deployment: set `APP_USERNAME` / `APP_PASSWORD`
+(environment variables or `.streamlit/secrets.toml` — defaults `admin` / `change_me_now`).
+Replace with the AnalyticsHub portal's authentication when the platform is live.
+
+## Run locally
+
+```bash
+pip install -r requirements.txt
+streamlit run app.py
+```
+Windows: `run_windows.bat`. Containers: `Dockerfile` + `docker-compose.yml`.
+
+## Optional AI
+
+Set `OPENAI_API_KEY` (optionally `OPENAI_MODEL`, `OPENAI_BASE_URL`). Without a key the
+analyses run fully but the agent explains it cannot chat.
+
+## Test
+
+```bash
+python -m unittest discover -s tests -v   # utility tests
+# full-app check (all tabs execute): see scripts/ or use streamlit.testing.v1.AppTest
+```
+
+---
+Simulated data; AI outputs are interpretations, not validated clinical programming
+and never a substitute for statistical QC of regulatory deliverables.

@@ -32,6 +32,11 @@ def _load_table(path: str) -> pd.DataFrame:
     raise ValueError(f"Unsupported file type: {suffix}")
 
 
+def load_table_any(path: str) -> pd.DataFrame:
+    """Public loader for any supported clinical table format."""
+    return _load_table(path)
+
+
 def inspect_uploaded_dataset(path: str) -> dict:
     df = _load_table(path)
     columns = [str(c) for c in df.columns.tolist()]

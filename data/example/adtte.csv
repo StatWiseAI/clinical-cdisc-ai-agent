@@ -1,0 +1,181 @@
+STUDYID,USUBJID,ARM,PARAMCD,PARAM,AVAL,CNSR,EVNTDESC,AVALU
+STA-2024-01,STA-2024-01-0001,Placebo,OS,Overall Survival (months),19.35,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0002,Placebo,OS,Overall Survival (months),9.46,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0003,Placebo,OS,Overall Survival (months),15.22,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0004,Placebo,OS,Overall Survival (months),14.74,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0005,Placebo,OS,Overall Survival (months),18.37,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0006,Placebo,OS,Overall Survival (months),6.25,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0007,Placebo,OS,Overall Survival (months),7.77,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0008,Placebo,OS,Overall Survival (months),11.2,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0009,Placebo,OS,Overall Survival (months),6.33,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0010,Placebo,OS,Overall Survival (months),11.41,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0011,Placebo,OS,Overall Survival (months),2.58,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0012,Placebo,OS,Overall Survival (months),2.13,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0013,Placebo,OS,Overall Survival (months),3.93,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0014,Placebo,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0015,Placebo,OS,Overall Survival (months),9.85,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0016,Placebo,OS,Overall Survival (months),7.73,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0017,Placebo,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0018,Placebo,OS,Overall Survival (months),7.96,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0019,Placebo,OS,Overall Survival (months),19.51,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0020,Placebo,OS,Overall Survival (months),13.72,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0021,Placebo,OS,Overall Survival (months),17.24,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0022,Placebo,OS,Overall Survival (months),2.12,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0023,Placebo,OS,Overall Survival (months),2.89,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0024,Placebo,OS,Overall Survival (months),12.66,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0025,Placebo,OS,Overall Survival (months),15.23,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0026,Placebo,OS,Overall Survival (months),3.85,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0027,Placebo,OS,Overall Survival (months),8.05,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0028,Placebo,OS,Overall Survival (months),7.87,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0029,Placebo,OS,Overall Survival (months),4.98,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0030,Placebo,OS,Overall Survival (months),16.08,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0031,Placebo,OS,Overall Survival (months),0.17,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0032,Placebo,OS,Overall Survival (months),6.89,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0033,Placebo,OS,Overall Survival (months),7.47,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0034,Placebo,OS,Overall Survival (months),13.99,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0035,Placebo,OS,Overall Survival (months),2.83,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0036,Placebo,OS,Overall Survival (months),20.04,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0037,Placebo,OS,Overall Survival (months),21.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0038,Placebo,OS,Overall Survival (months),10.87,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0039,Placebo,OS,Overall Survival (months),7.8,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0040,Placebo,OS,Overall Survival (months),3.07,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0041,Placebo,OS,Overall Survival (months),7.04,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0042,Placebo,OS,Overall Survival (months),3.59,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0043,Placebo,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0044,Placebo,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0045,Placebo,OS,Overall Survival (months),19.74,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0046,Placebo,OS,Overall Survival (months),11.27,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0047,Placebo,OS,Overall Survival (months),1.4,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0048,Placebo,OS,Overall Survival (months),10.63,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0049,Placebo,OS,Overall Survival (months),18.28,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0050,Placebo,OS,Overall Survival (months),14.25,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0051,Placebo,OS,Overall Survival (months),6.85,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0052,Placebo,OS,Overall Survival (months),19.54,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0053,Placebo,OS,Overall Survival (months),0.15,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0054,Placebo,OS,Overall Survival (months),13.38,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0055,Placebo,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0056,Placebo,OS,Overall Survival (months),17.12,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0057,Placebo,OS,Overall Survival (months),2.55,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0058,Placebo,OS,Overall Survival (months),21.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0059,Placebo,OS,Overall Survival (months),11.95,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0060,Placebo,OS,Overall Survival (months),1.07,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0061,STAT-100 Low Dose,OS,Overall Survival (months),8.16,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0062,STAT-100 Low Dose,OS,Overall Survival (months),8.85,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0063,STAT-100 Low Dose,OS,Overall Survival (months),3.66,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0064,STAT-100 Low Dose,OS,Overall Survival (months),3.04,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0065,STAT-100 Low Dose,OS,Overall Survival (months),1.33,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0066,STAT-100 Low Dose,OS,Overall Survival (months),23.3,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0067,STAT-100 Low Dose,OS,Overall Survival (months),2.57,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0068,STAT-100 Low Dose,OS,Overall Survival (months),22.38,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0069,STAT-100 Low Dose,OS,Overall Survival (months),16.48,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0070,STAT-100 Low Dose,OS,Overall Survival (months),12.98,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0071,STAT-100 Low Dose,OS,Overall Survival (months),10.22,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0072,STAT-100 Low Dose,OS,Overall Survival (months),8.27,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0073,STAT-100 Low Dose,OS,Overall Survival (months),4.69,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0074,STAT-100 Low Dose,OS,Overall Survival (months),7.81,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0075,STAT-100 Low Dose,OS,Overall Survival (months),3.12,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0076,STAT-100 Low Dose,OS,Overall Survival (months),10.95,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0077,STAT-100 Low Dose,OS,Overall Survival (months),17.59,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0078,STAT-100 Low Dose,OS,Overall Survival (months),10.77,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0079,STAT-100 Low Dose,OS,Overall Survival (months),18.94,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0080,STAT-100 Low Dose,OS,Overall Survival (months),6.05,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0081,STAT-100 Low Dose,OS,Overall Survival (months),2.61,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0082,STAT-100 Low Dose,OS,Overall Survival (months),22.36,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0083,STAT-100 Low Dose,OS,Overall Survival (months),13.8,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0084,STAT-100 Low Dose,OS,Overall Survival (months),5.21,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0085,STAT-100 Low Dose,OS,Overall Survival (months),5.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0086,STAT-100 Low Dose,OS,Overall Survival (months),10.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0087,STAT-100 Low Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0088,STAT-100 Low Dose,OS,Overall Survival (months),1.09,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0089,STAT-100 Low Dose,OS,Overall Survival (months),3.94,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0090,STAT-100 Low Dose,OS,Overall Survival (months),9.1,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0091,STAT-100 Low Dose,OS,Overall Survival (months),0.66,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0092,STAT-100 Low Dose,OS,Overall Survival (months),16.37,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0093,STAT-100 Low Dose,OS,Overall Survival (months),24.0,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0094,STAT-100 Low Dose,OS,Overall Survival (months),7.6,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0095,STAT-100 Low Dose,OS,Overall Survival (months),13.93,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0096,STAT-100 Low Dose,OS,Overall Survival (months),0.68,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0097,STAT-100 Low Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0098,STAT-100 Low Dose,OS,Overall Survival (months),4.09,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0099,STAT-100 Low Dose,OS,Overall Survival (months),20.38,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0100,STAT-100 Low Dose,OS,Overall Survival (months),7.32,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0101,STAT-100 Low Dose,OS,Overall Survival (months),9.8,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0102,STAT-100 Low Dose,OS,Overall Survival (months),13.32,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0103,STAT-100 Low Dose,OS,Overall Survival (months),6.11,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0104,STAT-100 Low Dose,OS,Overall Survival (months),22.44,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0105,STAT-100 Low Dose,OS,Overall Survival (months),17.74,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0106,STAT-100 Low Dose,OS,Overall Survival (months),2.81,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0107,STAT-100 Low Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0108,STAT-100 Low Dose,OS,Overall Survival (months),21.88,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0109,STAT-100 Low Dose,OS,Overall Survival (months),20.02,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0110,STAT-100 Low Dose,OS,Overall Survival (months),8.06,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0111,STAT-100 Low Dose,OS,Overall Survival (months),0.48,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0112,STAT-100 Low Dose,OS,Overall Survival (months),12.76,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0113,STAT-100 Low Dose,OS,Overall Survival (months),8.15,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0114,STAT-100 Low Dose,OS,Overall Survival (months),13.85,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0115,STAT-100 Low Dose,OS,Overall Survival (months),4.5,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0116,STAT-100 Low Dose,OS,Overall Survival (months),14.59,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0117,STAT-100 Low Dose,OS,Overall Survival (months),8.32,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0118,STAT-100 Low Dose,OS,Overall Survival (months),0.04,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0119,STAT-100 Low Dose,OS,Overall Survival (months),9.12,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0120,STAT-100 Low Dose,OS,Overall Survival (months),3.77,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0121,STAT-100 High Dose,OS,Overall Survival (months),12.28,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0122,STAT-100 High Dose,OS,Overall Survival (months),11.98,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0123,STAT-100 High Dose,OS,Overall Survival (months),13.06,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0124,STAT-100 High Dose,OS,Overall Survival (months),18.91,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0125,STAT-100 High Dose,OS,Overall Survival (months),7.82,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0126,STAT-100 High Dose,OS,Overall Survival (months),2.65,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0127,STAT-100 High Dose,OS,Overall Survival (months),0.95,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0128,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0129,STAT-100 High Dose,OS,Overall Survival (months),9.31,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0130,STAT-100 High Dose,OS,Overall Survival (months),2.53,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0131,STAT-100 High Dose,OS,Overall Survival (months),6.14,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0132,STAT-100 High Dose,OS,Overall Survival (months),18.18,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0133,STAT-100 High Dose,OS,Overall Survival (months),15.67,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0134,STAT-100 High Dose,OS,Overall Survival (months),13.99,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0135,STAT-100 High Dose,OS,Overall Survival (months),4.88,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0136,STAT-100 High Dose,OS,Overall Survival (months),16.79,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0137,STAT-100 High Dose,OS,Overall Survival (months),7.1,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0138,STAT-100 High Dose,OS,Overall Survival (months),4.62,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0139,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0140,STAT-100 High Dose,OS,Overall Survival (months),18.97,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0141,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0142,STAT-100 High Dose,OS,Overall Survival (months),6.54,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0143,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0144,STAT-100 High Dose,OS,Overall Survival (months),13.17,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0145,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0146,STAT-100 High Dose,OS,Overall Survival (months),10.44,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0147,STAT-100 High Dose,OS,Overall Survival (months),14.12,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0148,STAT-100 High Dose,OS,Overall Survival (months),3.2,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0149,STAT-100 High Dose,OS,Overall Survival (months),4.59,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0150,STAT-100 High Dose,OS,Overall Survival (months),8.56,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0151,STAT-100 High Dose,OS,Overall Survival (months),3.56,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0152,STAT-100 High Dose,OS,Overall Survival (months),4.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0153,STAT-100 High Dose,OS,Overall Survival (months),8.45,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0154,STAT-100 High Dose,OS,Overall Survival (months),3.8,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0155,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0156,STAT-100 High Dose,OS,Overall Survival (months),6.03,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0157,STAT-100 High Dose,OS,Overall Survival (months),3.66,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0158,STAT-100 High Dose,OS,Overall Survival (months),10.62,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0159,STAT-100 High Dose,OS,Overall Survival (months),2.62,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0160,STAT-100 High Dose,OS,Overall Survival (months),0.38,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0161,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0162,STAT-100 High Dose,OS,Overall Survival (months),10.3,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0163,STAT-100 High Dose,OS,Overall Survival (months),9.69,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0164,STAT-100 High Dose,OS,Overall Survival (months),21.93,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0165,STAT-100 High Dose,OS,Overall Survival (months),15.56,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0166,STAT-100 High Dose,OS,Overall Survival (months),24.0,0,Death,MONTHS
+STA-2024-01,STA-2024-01-0167,STAT-100 High Dose,OS,Overall Survival (months),15.2,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0168,STAT-100 High Dose,OS,Overall Survival (months),21.74,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0169,STAT-100 High Dose,OS,Overall Survival (months),3.43,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0170,STAT-100 High Dose,OS,Overall Survival (months),18.9,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0171,STAT-100 High Dose,OS,Overall Survival (months),11.14,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0172,STAT-100 High Dose,OS,Overall Survival (months),8.46,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0173,STAT-100 High Dose,OS,Overall Survival (months),14.67,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0174,STAT-100 High Dose,OS,Overall Survival (months),4.34,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0175,STAT-100 High Dose,OS,Overall Survival (months),3.21,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0176,STAT-100 High Dose,OS,Overall Survival (months),3.08,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0177,STAT-100 High Dose,OS,Overall Survival (months),17.44,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0178,STAT-100 High Dose,OS,Overall Survival (months),4.56,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0179,STAT-100 High Dose,OS,Overall Survival (months),0.16,1,Censored,MONTHS
+STA-2024-01,STA-2024-01-0180,STAT-100 High Dose,OS,Overall Survival (months),2.68,1,Censored,MONTHS
