@@ -17,8 +17,7 @@ from dotenv import load_dotenv
 
 sys.path.append(str(Path(__file__).parent / "src"))
 
-from analysis import (AnalysisError, adsl_panel, ae_panel, analysis_summary_text,
-                      bds_panel, detect_type, generic_panel, tte_panel)
+from analysis import (AnalysisError, adsl_panel, ae_panel, analysis_summary_text, bds_panel, detect_type, generic_panel, tte_panel, adsl_advanced, bds_advanced, tte_advanced, ae_advanced)
 from auth import login_gate
 from config import AppConfig
 from datasets import (inspect_uploaded_dataset, load_table_any, save_uploaded_file,
