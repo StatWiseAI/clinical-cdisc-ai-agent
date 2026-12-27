@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path
+import openai
 from openai import OpenAI
 
 
@@ -56,12 +57,23 @@ Instructions:
 - For dataset questions, separate: (1) what is directly observed, (2) what is likely, (3) what still needs confirmation.
 """.strip()
 
-    response = client.chat.completions.create(
-        model=config.openai_model,
-        temperature=config.llm_temperature,
-        messages=[
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_content},
-        ],
-    )
+    try:
+        response = client.chat.completions.create(
+            model=config.openai_model,
+            temperature=config.llm_temperature,
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_content},
+            ],
+        )
+    except openai.RateLimitError:
+        return ("**OpenAI quota / billing problem.** The API key was rejected with a rate-limit "
+                "error — usually a new key with no prepaid credit (add a balance at "
+                "platform.openai.com → Billing) or an exhausted quota. The computed analyses "
+                "above stay fully available; the AI layer comes back once billing is set.")
+    except openai.AuthenticationError:
+        return ("**OpenAI key invalid.** The OPENAI_API_KEY was rejected (check for typos or a "
+                "revoked key at platform.openai.com → API keys).")
+    except openai.APIError as e:
+        return f"**OpenAI service error** ({type(e).__name__}). Please try again in a moment."
     return response.choices[0].message.content
