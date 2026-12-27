@@ -343,7 +343,7 @@ with tab_ai:
         with st.chat_message("user"):
             st.markdown(prompt)
         with st.chat_message("assistant"):
-            chunks = retrieve_context(knowledge_index, prompt, config.top_k) if knowledge_index else []
+            chunks = retrieve_context(prompt, knowledge_index, config.top_k) if knowledge_index else []
             with st.spinner("Thinking…"):
                 answer = answer_question(config, prompt, st.session_state.messages[-8:], chunks,
                                          (("\n\n".join(ds_ctx) if ds_ctx else "No datasets loaded.") + study_note))

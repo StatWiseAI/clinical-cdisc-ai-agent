@@ -84,7 +84,7 @@ def load_or_build_index(config, force_rebuild: bool = False) -> Dict:
 
 
 def retrieve_context(query: str, index: Dict, top_k: int = 5) -> List[Dict]:
-    if not index or not index.get("documents") or index.get("vectorizer") is None:
+    if not isinstance(index, dict) or not index or not index.get("documents") or index.get("vectorizer") is None:
         return []
     qv = index["vectorizer"].transform([query])
     sims = cosine_similarity(qv, index["matrix"]).flatten()
