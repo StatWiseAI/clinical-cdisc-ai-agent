@@ -194,3 +194,124 @@ def analysis_summary_text(kind: str, panel: dict) -> str:
                 f"Most common preferred terms: {panel['top_pt'].head(5).to_dict('records')}. "
                 f"Serious AEs: {len(panel['serious'])}.")
     return "Generic profile computed."
+
+
+# ---------------- advanced tier (opt-in) ----------------
+def adsl_advanced(df: pd.DataFrame) -> dict:
+    """Pairwise Tukey, effect size, Kruskal-Wallis, chi-square disposition, Table 1."""
+    out = {}
+    groups = [g["AGE"].dropna() for _, g in df.groupby("ARM")]
+    arms = sorted(df["ARM"].unique())
+    if len(groups) > 1 and all(len(g) > 2 for g in groups):
+        tk = stats.tukey_hsd(*groups)
+        rows = []
+        for i, a1 in enumerate(arms[:len(groups)]):
+            for j in range(i + 1, len(groups)):
+                if j < tk.pvalue.shape[0]:
+                    rows.append({"comparison": f"{a1} vs {arms[j]}",
+                                 "mean_diff": round(float(groups[j].mean() - groups[i].mean()), 2),
+                                 "p_tukey": round(float(tk.pvalue[j, i] if j < tk.pvalue.shape[1] else tk.pvalue[i, j]), 4)})
+        out["tukey"] = pd.DataFrame(rows)
+        grand = df["AGE"].dropna()
+        ss_between = sum(len(g) * (g.mean() - grand.mean()) ** 2 for g in groups)
+        ss_total = ((grand - grand.mean()) ** 2).sum()
+        out["eta_squared"] = round(float(ss_between / ss_total), 3) if ss_total else np.nan
+        out["kruskal_p"] = round(float(stats.kruskal(*groups).pvalue), 4)
+    if "EOSSTT" in df.columns:
+        ct = pd.crosstab(df["ARM"], df["EOSSTT"].astype(str).str.upper().str.startswith("COMPLETED"))
+        ct.columns = ["Discontinued", "Completed"] if False in ct.columns else ct.columns
+        try:
+            out["disposition_chi2_p"] = round(float(stats.chi2_contingency(ct)[1]), 4)
+        except ValueError:
+            out["disposition_chi2_p"] = None
+    t1 = df.groupby("ARM").agg(**{
+        "N": ("USUBJID", "nunique"), "Age mean (SD)": ("AGE", lambda s: f"{s.mean():.1f} ({s.std():.1f})")})
+    if "SEX" in df.columns:
+        t1["% Female"] = df.groupby("ARM").apply(lambda g: f"{(g['SEX'] == 'F').mean():.0%}")
+    if "WEIGHT" in df.columns:
+        t1["Weight mean (SD)"] = df.groupby("ARM")["WEIGHT"].apply(lambda s: f"{s.mean():.1f} ({s.std():.1f})")
+    out["table1"] = t1.reset_index()
+    return out
+
+
+def bds_advanced(df: pd.DataFrame, paramcd: str) -> dict:
+    """Mann-Whitney U + Holm correction on change from baseline at last visit."""
+    sub = df[df["PARAMCD"] == paramcd]
+    if "CHG" not in sub.columns or "AVISITN" not in sub.columns:
+        return {}
+    last = sub["AVISITN"].max()
+    end = sub[sub["AVISITN"] == last].dropna(subset=["CHG"])
+    arms = sorted(end["ARM"].unique())
+    ref = end[end["ARM"] == arms[0]]["CHG"]
+    raw = []
+    for a in arms[1:]:
+        other = end[end["ARM"] == a]["CHG"]
+        if len(ref) > 2 and len(other) > 2:
+            raw.append({"arm": a, "vs": arms[0], "p_mannwhitney": float(stats.mannwhitneyu(other, ref, alternative="two-sided").pvalue)})
+    if raw:
+        ps = np.array([r["p_mannwhitney"] for r in raw])
+        order = np.argsort(ps)
+        m = len(ps)
+        adj = np.empty(m)
+        running = 0.0
+        for rank, idx in enumerate(order[::-1]):
+            k = m - rank
+            running = max(running, ps[idx] * m / k)
+            adj[idx] = min(running, 1.0)
+        for r, a in zip(raw, adj):
+            r["p_holm"] = round(float(a), 4)
+            r["p_mannwhitney"] = round(r["p_mannwhitney"], 4)
+    return {"mw_tests": raw, "visit": last}
+
+
+def tte_advanced(df: pd.DataFrame) -> dict:
+    """Cox regression HR per arm vs reference (lifelines if available) + landmark survival."""
+    out = {}
+    try:
+        from lifelines import CoxPHFitter
+    except ImportError:
+        out["cox_note"] = "Cox regression unavailable (lifelines not installed)."
+        return out
+    d = df[["AVAL", "CNSR", "ARM"]].copy()
+    d["event"] = (d["CNSR"] == 0).astype(int)
+    ref = sorted(d["ARM"].unique())[0]
+    dd = pd.get_dummies(d, columns=["ARM"], drop_first=False)
+    for c in dd.columns:
+        if c.startswith("ARM_") and c == f"ARM_{ref}":
+            dd = dd.drop(columns=[c])
+    dd = dd.rename(columns={f"ARM_{a}": f"arm: {a}" for a in sorted(d['ARM'].unique())[1:]})
+    try:
+        cph = CoxPHFitter()
+        cph.fit(dd[["AVAL", "event"] + [c for c in dd.columns if c.startswith("arm:")]],
+                duration_col="AVAL", event_col="event")
+        out["cox"] = cph.summary[["coef", "exp(coef)", "exp(coef) lower 95%", "exp(coef) upper 95%", "p"]].round(4)
+        out["cox_note"] = f"Cox proportional hazards, reference arm: {ref}."
+    except Exception as e:
+        out["cox_note"] = f"Cox regression did not converge ({type(e).__name__})."
+    for m in (12, 24):
+        col = []
+        for arm, g in d.groupby("ARM"):
+            ev, dur = (g["event"].to_numpy(), g["AVAL"].to_numpy())
+            ts, ss = km_curve(dur, ev)
+            within = ts <= m
+            col.append({"arm": arm, f"S({m}mo)": round(float(ss[np.argmax(within)] if within.any() else ss[-1]), 3)})
+        out[f"landmark_{m}"] = pd.DataFrame(col)
+    return out
+
+
+def ae_advanced(df: pd.DataFrame) -> dict:
+    """Fisher exact + relative risk for AE incidence per arm vs reference."""
+    arms = sorted(df["ARM"].unique())
+    allsub = df.groupby("ARM")["USUBJID"].nunique()
+    withae = df.drop_duplicates("USUBJID").groupby("ARM")["USUBJID"].nunique()
+    ref = arms[0]
+    rows = []
+    for a in arms[1:]:
+        table = [[int(withae.get(a, 0)), int(allsub.get(a, 0) - withae.get(a, 0))],
+                 [int(withae.get(ref, 0)), int(allsub.get(ref, 0) - withae.get(ref, 0))]]
+        p = float(stats.fisher_exact(table)[1])
+        r1 = withae.get(a, 0) / allsub.get(a, 1)
+        r0 = withae.get(ref, 0) / allsub.get(ref, 1)
+        rows.append({"arm": a, "vs": ref, "incidence": f"{r1:.0%} vs {r0:.0%}",
+                     "rel_risk": round(r1 / r0, 2) if r0 else np.nan, "p_fisher": round(p, 4)})
+    return {"fisher": rows, "ref": ref}

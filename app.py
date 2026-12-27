@@ -227,6 +227,10 @@ with tab_stats:
         st.markdown(f"Detected structure: **{kind}**" +
                     (" — CDISC-style analyses follow." if kind != "GENERIC" else
                      " — generic profiling (no CDISC pattern matched)."))
+        depth = st.radio("Analysis depth", ["Basic", "Advanced"], horizontal=True,
+                         help="Basic: descriptives + primary comparisons. Advanced: pairwise "
+                              "tests with multiplicity control, effect sizes, nonparametric "
+                              "alternatives, Cox regression, exact tests — the full biometry kit.")
         panel = None
         try:
             if kind == "ADSL":
@@ -304,6 +308,47 @@ with tab_stats:
                 st.dataframe(panel["numeric"], use_container_width=True)
                 for c, vc in panel["categorical"].items():
                     st.markdown(f"**{c}**: " + ", ".join(f"{k} ({v})" for k, v in vc.items()))
+            if panel is not None and depth == "Advanced":
+                st.divider()
+                st.markdown("##### Advanced analyses")
+                try:
+                    if kind == "ADSL":
+                        adv = adsl_advanced(df)
+                        if "table1" in adv:
+                            st.markdown("**Table 1 — baseline characteristics by arm**")
+                            st.dataframe(adv["table1"], use_container_width=True, hide_index=True)
+                        if "tukey" in adv and len(adv["tukey"]):
+                            c1, c2 = st.columns(2)
+                            with c1:
+                                st.markdown("**Age — Tukey pairwise comparisons** (family-wise controlled)")
+                                st.dataframe(adv["tukey"], use_container_width=True, hide_index=True)
+                            with c2:
+                                st.markdown(f"Effect size η² = **{adv['eta_squared']}** · "
+                                            f"Kruskal–Wallis p = **{adv['kruskal_p']}** (nonparametric check) · "
+                                            f"Disposition × arm chi² p = **{adv.get('disposition_chi2_p')}**")
+                    elif kind == "BDS":
+                        adv = bds_advanced(df, panel["paramcd"])
+                        if adv.get("mw_tests"):
+                            st.markdown(f"**Change from baseline at visit {adv['visit']} — Mann–Whitney U with Holm correction**")
+                            st.dataframe(pd.DataFrame(adv["mw_tests"]), use_container_width=True, hide_index=True)
+                        else:
+                            st.caption("Advanced BDS tests need CHG and multiple arms.")
+                    elif kind == "TTE":
+                        adv = tte_advanced(df)
+                        st.caption(adv.get("cox_note", ""))
+                        if "cox" in adv:
+                            st.markdown("**Cox regression — hazard ratios (HR < 1 = lower risk)**")
+                            st.dataframe(adv["cox"], use_container_width=True)
+                        for m in (12, 24):
+                            if f"landmark_{m}" in adv:
+                                st.dataframe(adv[f"landmark_{m}"], use_container_width=True, hide_index=True)
+                    elif kind == "AE":
+                        adv = ae_advanced(df)
+                        if adv.get("fisher"):
+                            st.markdown(f"**AE incidence — Fisher exact vs {adv['ref']}**")
+                            st.dataframe(pd.DataFrame(adv["fisher"]), use_container_width=True, hide_index=True)
+                except Exception as e:
+                    st.caption(f"Advanced block incomplete: {type(e).__name__}.")
             if panel is not None:
                 st.session_state[f"summary_{d['name']}"] = analysis_summary_text(kind, panel)
         except AnalysisError as e:
